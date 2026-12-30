@@ -86,7 +86,7 @@ body { background:linear-gradient(135deg,#0d1033 0%,#1a2060 50%,#0d1033 100%); m
 .mode-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:6px; }
 .mode-btn { padding:14px 10px; border-radius:10px; border:2px solid var(--mid); background:var(--offwhite); color:var(--ink); font-family:Arial,sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition:border-color .2s,background .2s; text-align:center; }
 .mode-btn .mode-icon { font-size:1.6rem; display:block; margin-bottom:5px; }
-.mode-btn .mode-sub { font-size:.875rem; color:#666; display:block; margin-top:2px; font-weight:400; }
+.mode-btn .mode-sub { font-size:.875rem; color:#595959; display:block; margin-top:2px; font-weight:400; }
 .mode-btn:hover, .mode-btn[aria-pressed="true"] { border-color:var(--violet); background:#dde0f0; }
 .name-row { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
 .player-dot { width:12px; height:12px; border-radius:50%; flex-shrink:0; }
@@ -104,7 +104,7 @@ body { background:linear-gradient(135deg,#0d1033 0%,#1a2060 50%,#0d1033 100%); m
 .closing-opt { padding:10px 12px; border-radius:8px; border:2px solid var(--mid); background:white; font-family:Arial,sans-serif; font-size:.875rem; font-weight:700; cursor:pointer; transition:border-color .2s,background .2s; text-align:center; color:var(--ink); }
 .closing-opt:hover, .closing-opt[aria-pressed="true"] { border-color:var(--orange); background:#fff3e0; }
 .closing-opt .co-icon { font-size:1.3rem; display:block; margin-bottom:4px; }
-.closing-opt .co-sub { font-size:.875rem; color:#666; display:block; margin-top:2px; font-weight:400; }
+.closing-opt .co-sub { font-size:.875rem; color:#595959; display:block; margin-top:2px; font-weight:400; }
 
 .start-btn { width:100%; padding:14px; background:var(--violet); border:none; border-radius:10px; font-family:'Bungee',cursive; font-size:1rem; letter-spacing:1px; color:white; cursor:pointer; margin-top:18px; transition:background .2s,transform .15s; box-shadow:0 4px 16px rgba(38,45,104,.4); }
 .start-btn:hover { background:var(--violet-lt); transform:translateY(-2px); }
@@ -206,7 +206,7 @@ body { background:linear-gradient(135deg,#0d1033 0%,#1a2060 50%,#0d1033 100%); m
 .je-feedback.correct { background:#e8f5e9; border-left:4px solid var(--green); color:#1b5e20; }
 .je-feedback.wrong   { background:#fce4ec; border-left:4px solid var(--red); color:#7f0000; }
 .je-feedback.hint    { background:#fff3e0; border-left:4px solid var(--orange); color:#6d3b00; }
-.attempt-note { font-size:.875rem; color:#666; text-align:center; margin-bottom:9px; }
+.attempt-note { font-size:.875rem; color:#595959; text-align:center; margin-bottom:9px; }
 .modal-btn { width:100%; padding:13px; min-height:44px; border:none; border-radius:8px; font-family:'Bungee',cursive; font-size:1rem; letter-spacing:1px; cursor:pointer; transition:background .2s,transform .15s; margin-top:4px; }
 .modal-btn.primary { background:var(--violet); color:white; }
 .modal-btn.primary:hover { background:var(--violet-lt); }
@@ -217,7 +217,7 @@ body { background:linear-gradient(135deg,#0d1033 0%,#1a2060 50%,#0d1033 100%); m
 .card-drawn { background:linear-gradient(135deg,#fff9e6,#fff3cc); border:2px solid var(--orange); border-radius:12px; padding:18px; text-align:center; margin-bottom:14px; }
 .card-drawn.cc { background:linear-gradient(135deg,#e8f5e9,#d0f0d8); border-color:var(--green); }
 .card-icon { font-size:2.2rem; display:block; margin-bottom:7px; }
-.card-type { font-size:.875rem; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#888; display:block; margin-bottom:5px; }
+.card-type { font-size:.875rem; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:#595959; display:block; margin-bottom:5px; }
 .card-text { font-size:1rem; font-weight:700; color:var(--ink); line-height:1.5; }
 
 /* ── CYCLE SCREEN ── */
@@ -259,7 +259,7 @@ body { background:linear-gradient(135deg,#0d1033 0%,#1a2060 50%,#0d1033 100%); m
 .t-account-body { display:grid; grid-template-columns:1fr 1fr; }
 .t-col { padding:6px 8px; min-height:52px; }
 .t-col:first-child { border-right:2px solid var(--mid); }
-.t-col-label { font-size:.875rem; color:#666; text-align:center; display:block; margin-bottom:3px; text-transform:uppercase; }
+.t-col-label { font-size:.875rem; color:#595959; text-align:center; display:block; margin-bottom:3px; text-transform:uppercase; }
 .t-col-val { font-family:'Roboto Slab',serif; font-size:.875rem; color:var(--ink); text-align:center; display:block; margin-bottom:2px; }
 .t-balance-row { grid-column:1/-1; border-top:2px solid var(--mid); padding:6px 10px; background:#eef0f8; display:flex; flex-direction:column; gap:5px; }
 .t-balance-label { font-size:.875rem; color:#333; text-transform:uppercase; font-weight:700; }
@@ -308,7 +308,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 .fs-drop-zone.drag-over { border-color:var(--orange); background:#fff9e6; }
 .fs-drop-zone.wrong-flash { border-color:var(--red); background:#fce4ec; animation:wrongFlash .4s ease; }
 @keyframes wrongFlash { 0%{background:#fce4ec} 50%{background:#ffcdd2} 100%{background:#fce4ec} }
-.fs-drop-zone-label { font-size:.875rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#888; text-align:center; margin-bottom:6px; }
+.fs-drop-zone-label { font-size:.875rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#595959; text-align:center; margin-bottom:6px; }
 .acct-chip { background:white; border:2px solid var(--mid); border-radius:6px; padding:5px 10px; font-size:.875rem; font-weight:700; cursor:grab; user-select:none; transition:border-color .2s,box-shadow .2s; color:var(--ink); text-align:center; }
 .acct-chip:hover { border-color:var(--violet); box-shadow:0 2px 8px rgba(38,45,104,.2); }
 .acct-chip.dragging { opacity:.5; cursor:grabbing; }
@@ -341,7 +341,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 .closing-select.error { border-color:var(--red); }
 .closing-amt { width:85px; border:1px solid var(--mid); border-radius:4px; padding:5px 6px; font-family:'Roboto Slab',serif; font-size:.875rem; text-align:right; outline:none; background:white; color:var(--ink); }
 .closing-amt:focus { border-color:var(--violet); }
-.zero-note { font-size:.75rem; color:#666; font-style:italic; margin-top:5px; display:block; }
+.zero-note { font-size:.75rem; color:#595959; font-style:italic; margin-top:5px; display:block; }
 
 /* CHECK section */
 .check-section { background:var(--violet); border-radius:10px; padding:18px 20px; margin-top:20px; border:2px solid var(--orange); position:relative; text-align:center; }
@@ -408,7 +408,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 .complete-banner p { font-size:.875rem; color:rgba(255,255,255,.7); }
 .complete-body { padding:26px 26px; }
 .score-display { font-family:'Bungee',cursive; font-size:3.2rem; color:var(--violet); display:block; margin:10px 0; }
-.score-label { font-size:.875rem; letter-spacing:2px; text-transform:uppercase; color:#888; }
+.score-label { font-size:.875rem; letter-spacing:2px; text-transform:uppercase; color:#595959; }
 .score-breakdown { display:flex; flex-direction:column; gap:5px; margin:14px 0; text-align:left; }
 .score-row { display:flex; justify-content:space-between; align-items:center; padding:7px 13px; border-radius:6px; font-size:.875rem; background:var(--offwhite); border:1px solid var(--mid); }
 .score-row-label { color:#444; }
@@ -446,9 +446,195 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 .level-desc { font-size:.875rem; color:rgba(255,255,255,.85); line-height:1.4; }
 .level-txn { font-size:.8rem; color:#FF9F1C; margin-top:2px; font-weight:700; }
 </style>
+<style id="a11y-style">
+/* OpenDyslexic font license:
+Copyright (c) 2019-07-29, Abbie Gonzalez (https://abbiecod.es|support@abbiecod.es),
+with Reserved Font Name OpenDyslexic.
+Copyright (c) 12/2012 - 2019
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{font-family:'OpenDyslexicEmbed';font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'OpenDyslexicEmbed';font-weight:700;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2');}
+
+#a11y-btn{position:fixed;left:12px;bottom:12px;z-index:10000;min-width:52px;min-height:44px;padding:8px 14px;border-radius:24px;background:#fff;color:#262D68;border:3px solid #FF9F1C;font:700 1rem Arial,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.4);}
+#a11y-panel{position:fixed;left:12px;bottom:68px;z-index:10000;width:min(19rem,calc(100vw - 24px));max-height:calc(100vh - 90px);overflow-y:auto;background:#fff;color:#000;border:3px solid #262D68;border-radius:12px;padding:14px;font:1rem/1.5 Arial,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.5);}
+#a11y-panel[hidden]{display:none;}
+#a11y-panel fieldset{border:0;margin-bottom:8px;}
+#a11y-panel legend,#a11y-panel h2{font-size:1rem;font-weight:700;margin-bottom:4px;}
+#a11y-panel label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer;}
+#a11y-panel input{width:1.1rem;height:1.1rem;}
+#a11y-reset{width:100%;min-height:40px;border:2px solid #262D68;border-radius:8px;background:#f0f2ff;color:#000;font:700 1rem Arial,sans-serif;cursor:pointer;}
+body{padding-bottom:64px;}
+
+/* text size: nearly everything is in rem, so the root size drives it */
+html.a11y-lg{font-size:118%;}
+html.a11y-xl{font-size:135%;}
+/* the board is resized in rem so cells grow with their labels */
+html.a11y-lg .monopoly-board,html.a11y-xl .monopoly-board,html.a11y-dys .monopoly-board{grid-template-columns:4.875rem repeat(9,3.625rem) 4.875rem !important;grid-template-rows:4.875rem repeat(9,3.625rem) 4.875rem !important;}
+html.a11y-dys .monopoly-board{grid-template-columns:5.5rem repeat(9,4.4rem) 5.5rem !important;grid-template-rows:5.5rem repeat(9,4.4rem) 5.5rem !important;}
+html.a11y-lg .board-wrapper,html.a11y-xl .board-wrapper,html.a11y-dys .board-wrapper{overflow-x:auto;justify-content:safe center;align-items:safe center;}
+html.a11y-lg .space-name,html.a11y-lg .space-price,html.a11y-xl .space-name,html.a11y-xl .space-price{font-size:.7rem;}
+html.a11y-lg .sidebar,html.a11y-xl .sidebar{max-width:min(22rem,100%);}
+html.a11y-lg .status-msg,html.a11y-xl .status-msg{max-width:none;}
+html.a11y-lg .modal-box,html.a11y-xl .modal-box{max-width:min(46rem,100%);overflow-x:auto;}
+
+/* spacing (board left alone so names stay inside their squares) */
+html.a11y-space body *:not(.space):not(.space *){line-height:1.7 !important;letter-spacing:.08em !important;word-spacing:.16em !important;}
+html.a11y-space p{margin-bottom:.6em;}
+
+html.a11y-dys body,html.a11y-dys body *{font-family:'OpenDyslexicEmbed',Arial,sans-serif !important;}
+
+/* high contrast */
+html.a11y-hc body,html.a11y-hc .setup-screen{background:#000 !important;}
+html.a11y-hc :is(.setup-box,.modal-box,.sidebar-card,.phase-card,.gate-card,.complete-box) :is(p,span,div,td,label,em,li,legend){color:#000 !important;}
+html.a11y-hc :is(.setup-header,.modal-header,.sidebar-header,.phase-card-header,.gate-header,.complete-banner,.cycle-header,.game-header,.check-section,.cpu-modal-box,.fs-stmt-title,th,.total-row td,.t-account-name),
+html.a11y-hc :is(.setup-header,.modal-header,.sidebar-header,.phase-card-header,.gate-header,.complete-banner,.cycle-header,.game-header,.check-section,.cpu-modal-box,.total-row) *:not(input):not(button):not(select){background-color:#000 !important;color:#fff !important;}
+html.a11y-hc .check-section::before{background:#000;color:#fff;}
+html.a11y-hc :is(.level-opt,.level-opt *){color:#fff !important;}
+html.a11y-hc .level-opt{background:#000 !important;}
+html.a11y-hc .level-opt.selected{outline:4px solid #FFD700;}
+html.a11y-hc .closing-opt[aria-pressed="true"]{outline:4px solid #000;}
+html.a11y-hc :is(select,input,textarea){background:#fff !important;color:#000 !important;border:2px solid #000 !important;}
+html.a11y-hc :is(.space,.board-center,.monopoly-board){background:#fff !important;color:#000 !important;}
+html.a11y-hc :is(.space,.board-center) *{color:#000 !important;}
+html.a11y-hc :is(button.modal-btn,.roll-btn,.start-btn,.check-btn,.next-phase-btn,.fs-submit-btn,.gate-submit-btn,.replay-btn,.exit-scorm-btn,.cpu-modal-close,.download-btn){background:#000080 !important;color:#fff !important;border:2px solid #fff !important;}
+html.a11y-space .monopoly-board,html.a11y-space .monopoly-board *{letter-spacing:normal !important;word-spacing:normal !important;line-height:1.2 !important;}
+html.a11y-dys .monopoly-board{grid-template-columns:5.75rem repeat(9,5rem) 5.75rem !important;grid-template-rows:5.75rem repeat(9,5rem) 5.75rem !important;}
+html.a11y-dys .space-name,html.a11y-dys .space-price{font-size:.65rem !important;overflow-wrap:anywhere;max-width:100%;}
+
+button,.download-btn{min-height:44px;}
+.pip{width:44px !important;height:44px !important;}
+/* where you are on the board */
+.token-p1,.token-cpu{position:absolute;left:50%;right:auto;transform:translateX(-50%);z-index:12;padding:1px 7px;border-radius:9px;font:700 .75rem/1.35 Arial,sans-serif;white-space:nowrap;animation:none;box-shadow:0 1px 4px rgba(0,0,0,.5);}
+.token-p1{top:-10px;bottom:auto;background:#262D68;color:#fff;border:2px solid #FFD700;}
+.token-cpu{bottom:-9px;top:auto;background:#fff;color:#5d3200;border:2px solid #a34700;}
+.space.here-p1{background:#fff3b0;outline:4px solid #262D68;outline-offset:-3px;z-index:6;}
+.space.here-cpu{z-index:5;}
+.space.here-cpu:not(.here-p1){outline:3px dashed #a34700;outline-offset:-3px;}
+.start-pill{background:#0A713A;color:#fff;font-size:.75rem;padding:1px 7px;border-radius:4px;letter-spacing:1px;}
+.board-key{list-style:none;margin-top:12px;font-size:.875rem;line-height:1.9;color:#1a1a2e;text-align:left;}
+.board-key .key-pill{position:static;transform:none;display:inline-block;}
+.center-loc{margin-top:12px;padding:8px 14px;background:#fff;border:2px solid #262D68;border-radius:8px;font-size:1rem;color:#1a1a2e;text-align:center;}
+html.a11y-hc .space .token-p1{background:#262D68 !important;color:#fff !important;}
+html.a11y-hc .space .start-pill{background:#000 !important;color:#fff !important;}
+/* right/wrong shown in words as well as color */
+.row-ok:not(.total-row),.row-ok:not(.total-row)>td{background:#e8f5e9 !important;}
+.row-no:not(.total-row),.row-no:not(.total-row)>td{background:#fce4ec !important;}
+.row-ok{outline:2px solid #0A713A;} .row-no{outline:2px solid #b3152a;}
+.row-mark{display:inline-block;margin:4px 0 0 10px;font:700 .875rem Arial,sans-serif;white-space:nowrap;}
+.row-mark.ok{color:#0A713A;} .row-mark.no{color:#b3152a;}
+.total-row .row-mark{color:#fff;}
+.work-check{text-align:center;margin:18px 0 4px;}
+.work-check .je-feedback{text-align:left;margin-top:10px;}
+.tx-table tbody tr:not(.total-row) td:nth-child(2),.tx-table tbody tr:not(.total-row) td:nth-child(3),.tx-table tbody tr:not(.total-row) td:nth-child(5),.tx-table th:nth-child(2),.tx-table th:nth-child(3),.tx-table th:nth-child(5){text-align:left !important;}
+.closing-title{display:block;font-weight:700;color:#262D68;margin-bottom:6px;}
+</style>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
+<button type="button" id="a11y-btn" aria-expanded="false" aria-controls="a11y-panel" aria-label="Aa Display options">Aa</button>
+<div id="a11y-panel" role="group" aria-label="Display options" hidden>
+  <h2>Display options</h2>
+  <fieldset><legend>Text size</legend>
+    <label><input type="radio" name="a11y-size" value="" checked> Default</label>
+    <label><input type="radio" name="a11y-size" value="a11y-lg"> Large</label>
+    <label><input type="radio" name="a11y-size" value="a11y-xl"> Extra large</label>
+  </fieldset>
+  <label><input type="checkbox" value="a11y-space"> Wider spacing</label>
+  <label><input type="checkbox" value="a11y-dys"> Dyslexia-friendly font</label>
+  <label><input type="checkbox" value="a11y-hc"> High contrast</label>
+  <button type="button" id="a11y-reset">Reset</button>
+</div>
 <div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 <div id="sr-alert"    class="sr-only" aria-live="assertive" aria-atomic="true"></div>
 
@@ -471,13 +657,13 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 
       <div class="level-selector-wrap">
         <p class="level-selector-label">Select Your Level</p>
-        <div role="radiogroup" aria-label="Game level selection">
+        <div role="group" aria-label="Game level selection">
           <button type="button" class="level-opt selected" id="level-btn-1" aria-pressed="true" onclick="setLevel(1)">
             <span class="level-badge" aria-hidden="true">1</span>
             <span class="level-info">
               <span class="level-title">Level 1: Getting Started</span>
               <span class="level-desc">1 round around the board. All property landings require a purchase transaction.</span>
-              <span class="level-txn">Approx. 8-12 transactions</span>
+              <span class="level-txn">Approx. 6-12 transactions</span>
             </span>
           </button>
           <button type="button" class="level-opt" id="level-btn-2" aria-pressed="false" onclick="setLevel(2)">
@@ -485,7 +671,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
             <span class="level-info">
               <span class="level-title">Level 2: Building Equity</span>
               <span class="level-desc">2 rounds around the board. You choose whether to purchase each property you land on.</span>
-              <span class="level-txn">Approx. 10-16 transactions</span>
+              <span class="level-txn">Approx. 5-20 transactions, depending on what you buy</span>
             </span>
           </button>
           <button type="button" class="level-opt" id="level-btn-3" aria-pressed="false" onclick="setLevel(3)">
@@ -493,27 +679,27 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
             <span class="level-info">
               <span class="level-title">Level 3: Full Portfolio</span>
               <span class="level-desc">2 rounds around the board. All property landings require a purchase transaction.</span>
-              <span class="level-txn">Approx. 16-22 transactions</span>
+              <span class="level-txn">Approx. 12-20 transactions</span>
             </span>
           </button>
         </div>
       </div>
       <div class="setup-rules" style="margin-top:10px;background:#f0f2ff;border-left-color:#262D68;font-size:.875rem;">
-        <strong>Accessibility:</strong> This game is designed for desktop or tablet use with a keyboard and mouse. If you use assistive technology or require an accessible format, please contact your instructor.
+        <strong>Accessibility:</strong> Select the <strong>Aa</strong> button for larger text, wider spacing, a dyslexia-friendly font, or high contrast. This game is designed for desktop or tablet use with a keyboard and mouse. If you use assistive technology or require an accessible format, please contact your instructor.
       </div>
 
 
       <div class="closing-question">
-        <p>Does your course use <strong>Retained Earnings</strong> directly in closing entries?</p>
-        <div class="closing-opts">
+        <p id="q-closing">Does your course use <strong>Retained Earnings</strong> directly in closing entries?</p>
+        <div class="closing-opts" role="group" aria-labelledby="q-closing">
           <button type="button" class="closing-opt" id="close-yes" aria-pressed="true" onclick="setClosingMethod('re')"><span class="co-icon">✅</span>Yes<span class="co-sub">Close directly to Retained Earnings</span></button>
           <button type="button" class="closing-opt" id="close-no"  aria-pressed="false" onclick="setClosingMethod('is')"><span class="co-icon">📊</span>No<span class="co-sub">Use Income Summary first</span></button>
         </div>
       </div>
 
       <div class="closing-question">
-        <p>Which accounting standards does your course follow?</p>
-        <div class="closing-opts">
+        <p id="q-standard">Which accounting standards does your course follow?</p>
+        <div class="closing-opts" role="group" aria-labelledby="q-standard">
           <button type="button" class="closing-opt" id="std-gaap" aria-pressed="true" onclick="setStandard('gaap')"><span class="co-icon">🇺🇸</span>US GAAP<span class="co-sub">Standard US terminology</span></button>
           <button type="button" class="closing-opt" id="std-ifrs" aria-pressed="false" onclick="setStandard('ifrs')"><span class="co-icon">🌍</span>IFRS<span class="co-sub">International terminology</span></button>
         </div>
@@ -525,7 +711,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 </div>
 
 <!-- ══ GAME SCREEN ══ -->
-<div id="game-screen" id="main-content">
+<div id="game-screen" role="main">
   <!-- CPU turn modal -->
   <div class="cpu-modal-overlay hidden" id="cpu-modal" role="dialog" aria-modal="true" aria-labelledby="cpu-modal-title" aria-describedby="cpu-modal-text">
     <div class="cpu-modal-box">
@@ -535,22 +721,13 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
     </div>
   </div>
 
-  <!-- TB reference reminder modal -->
-  <div class="cpu-modal-overlay hidden" id="tb-ref-modal" role="dialog" aria-modal="true" aria-labelledby="tb-ref-modal-title" aria-describedby="tb-ref-modal-desc">
-    <div class="cpu-modal-box">
-      <span class="cpu-modal-title" id="tb-ref-modal-title">📋 Need Prior Data?</span>
-      <p class="cpu-modal-text" id="tb-ref-modal-desc">The toggle buttons at the top of this screen let you view your prior phase work without leaving this page. Look for the <strong style="color:var(--orange);">View</strong> buttons just above the trial balance table.</p>
-      <button class="cpu-modal-close" id="tb-ref-stay-btn" onclick="tbRefModalStay()" style="margin-bottom:10px;">Got It, I'll Use the Toggle</button>
-      <button class="cpu-modal-close" id="tb-ref-back-btn" onclick="tbRefModalGoBack()" style="background:#444;color:white;">Go Back Anyway</button>
-    </div>
-  </div>
   <header class="game-header">
     <div><div class="game-title">Boardwalk Books LLC<span>Crestwood Heights</span></div></div>
     <div class="scoreboard" id="scoreboard"></div>
     <div class="round-badge" id="round-badge">Round 1 of 2</div>
   </header>
   <div class="board-wrapper">
-    <div class="monopoly-board" id="monopoly-board" role="region" aria-label="Crestwood Heights game board" aria-live="polite"></div>
+    <div class="monopoly-board" id="monopoly-board" role="region" aria-label="Crestwood Heights game board"></div>
     <div class="sidebar">
       <div class="sidebar-card">
         <div class="sidebar-header">🎲 Roll the Dice</div>
@@ -572,6 +749,16 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
   </div>
 </div>
 
+  <!-- TB reference reminder modal -->
+  <div class="cpu-modal-overlay hidden" id="tb-ref-modal" role="dialog" aria-modal="true" aria-labelledby="tb-ref-modal-title" aria-describedby="tb-ref-modal-desc">
+    <div class="cpu-modal-box">
+      <span class="cpu-modal-title" id="tb-ref-modal-title">📋 Need Prior Data?</span>
+      <p class="cpu-modal-text" id="tb-ref-modal-desc">The toggle buttons at the top of this screen let you view your prior phase work without leaving this page. Look for the <strong style="color:var(--orange);">View</strong> buttons just above the trial balance table.</p>
+      <button class="cpu-modal-close" id="tb-ref-stay-btn" onclick="tbRefModalStay()" style="margin-bottom:10px;">Got It, I'll Use the Toggle</button>
+      <button class="cpu-modal-close" id="tb-ref-back-btn" onclick="tbRefModalGoBack()" style="background:#444;color:white;">Go Back Anyway</button>
+    </div>
+  </div>
+
 <!-- ══ JOURNAL ENTRY MODAL ══ -->
 <div class="overlay" id="je-overlay" role="dialog" aria-modal="true" aria-labelledby="je-title">
   <div class="modal-box">
@@ -583,8 +770,8 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
         <thead><tr><th style="width:42%">Account</th><th style="width:29%">Debit ($)</th><th style="width:29%">Credit ($)</th></tr></thead>
         <tbody id="je-tbody"></tbody>
       </table>
-      <div class="attempt-note" id="je-attempt-note">Attempt 1 of 2</div>
-      <div class="je-feedback" id="je-feedback"></div>
+      <div class="attempt-note" id="je-attempt-note" aria-live="polite">Attempt 1 of 2</div>
+      <div class="je-feedback" id="je-feedback" aria-live="polite" aria-atomic="true"></div>
       <button class="modal-btn primary" id="je-submit-btn" onclick="submitJE()">Submit Entry</button>
       <button class="modal-btn success" id="je-continue-btn" onclick="continueAfterJE()" style="display:none;margin-top:7px;">Continue &rarr;</button>
     </div>
@@ -614,14 +801,14 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 </div>
 
 <!-- ══ ACCOUNTING CYCLE ══ -->
-<div id="cycle-screen">
+<div id="cycle-screen" role="main">
   <div class="cycle-header"><h1>Accounting Cycle: Boardwalk Books LLC</h1><p>Crestwood Heights &bull; Complete all 7 phases.</p><p style="font-size:.75rem;color:rgba(255,255,255,.75);margin-top:3px;">&#169; 2026 Jennifer Coon. All rights reserved. Free for educational use. Not for resale.</p></div>
   <div class="phase-pips" role="navigation" aria-label="Phases" id="phase-pips-nav"></div>
   <div class="cycle-main" id="cycle-main"></div>
 </div>
 
 <!-- ══ REFLECTION GATE ══ -->
-<div id="reflection-gate-screen">
+<div id="reflection-gate-screen" role="main">
   <div class="gate-wrap">
     <div class="gate-card">
       <div class="gate-header">
@@ -631,7 +818,7 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
       <div class="gate-body">
         <p class="gate-prompt">What was the most challenging part of the accounting cycle for you? Identify one specific transaction from your game that changed how you think about debits and credits.</p>
         <textarea class="gate-textarea" id="gate-reflection" placeholder="Write your reflection here (minimum 40 characters)..." aria-label="Reflection" aria-required="true"></textarea>
-        <div class="gate-char" id="gate-char-count" style="color:#888;">0 / 40 characters minimum</div>
+        <div class="gate-char" id="gate-char-count" style="color:#595959;">0 / 40 characters minimum</div>
         <div class="gate-error" id="gate-error">Please write at least 40 characters before continuing.</div>
         <button class="gate-submit-btn" onclick="submitReflection()">See My Results &rarr;</button>
       </div>
@@ -640,13 +827,13 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 </div>
 
 <!-- ══ COMPLETE SCREEN ══ -->
-<div id="complete-screen">
+<div id="complete-screen" role="main">
   <div class="complete-wrap">
     <div class="complete-box">
       <div class="complete-banner"><h2>Books Closed!</h2><p>You completed the full accounting cycle for Boardwalk Books LLC in Crestwood Heights.</p></div>
       <div class="complete-body">
         <span class="score-label">Your Final Score</span>
-        <span class="score-display" id="final-score-display">0/90</span>
+        <span class="score-display" id="final-score-display">0/100</span>
         <div class="score-breakdown" id="score-breakdown"></div>
         <div class="badge-msg" id="badge-msg" style="display:none;background:#e8f5e9;border-color:var(--green);"><strong>Great work!</strong> Download your reflection card and submit it to your instructor per course instructions.</div>
         <div class="no-badge-msg" id="no-badge-msg" style="display:none;">Download your reflection card and submit it to your instructor per course instructions. Review the phases above to strengthen any areas before your next assessment.</div>
@@ -667,25 +854,39 @@ input[type=number] { -moz-appearance:textfield; appearance:textfield; }
 <script>
 // SCORM
 const SCORM=(function(){
-  let api=null,ok=false;
+  let api=null,ok=false,done=false;
   function find(w){try{let t=0;while(w&&!w.API&&w.parent&&w.parent!==w&&t<10){w=w.parent;t++;}return(w&&w.API)||null;}catch(e){return null;}}
   return{
-    init(){try{api=find(window);if(api){api.LMSInitialize('');ok=true;}}catch(e){}return ok;},
+    init(){
+      try{
+        api=find(window);
+        if(!api){try{api=window.opener?find(window.opener):null;}catch(e){}}
+        if(api){
+          api.LMSInitialize('');ok=true;
+          // without this, some LMSs mark a student who quits early as completed
+          const st=api.LMSGetValue('cmi.core.lesson_status');
+          if(!st||st==='not attempted')api.LMSSetValue('cmi.core.lesson_status','incomplete');
+        }
+      }catch(e){}
+      return ok;
+    },
     // Save score and status immediately but do NOT call LMSFinish yet
     // LMSFinish is deferred until student clicks exit or unloads the page
     // This prevents Canvas from redirecting before the student downloads their card
     save(score){
-      if(!api||!ok)return;
+      if(!api||!ok||done)return false;
       try{
-        api.LMSSetValue('cmi.core.score.raw',score);
+        const a=api.LMSSetValue('cmi.core.score.raw',score);
         api.LMSSetValue('cmi.core.score.min','0');
-        api.LMSSetValue('cmi.core.score.max','90');
+        api.LMSSetValue('cmi.core.score.max','100');
         api.LMSSetValue('cmi.core.lesson_status','completed');
-        api.LMSCommit(''); // commits data without finishing session
-      }catch(e){}
+        const b=api.LMSCommit(''); // commits data without finishing session
+        return String(a)!=='false'&&String(b)!=='false';
+      }catch(e){return false;}
     },
     finish(){
-      if(!api||!ok)return;
+      if(!api||!ok||done)return;
+      done=true;
       try{api.LMSFinish('');}catch(e){}
     }
   };
@@ -767,6 +968,20 @@ const LEDGER_CARDS=[
   {text:'Collected cash from Accounts Receivable. Receive $60.',type:'ar-collect',amount:60},
 ];
 
+// Accounts Receivable, Levels 2 and 3 only. The billing card is the first card drawn of any kind,
+// so students reliably see a receivable. The collection card sits near the top of the Ledger deck.
+const AR_BILL_CARD={text:'You provided consulting services on account for $150. The client will pay later.',type:'ar-bill',amount:150};
+let arBilled=false;
+function ledgerCards(){return shuffle(LEDGER_CARDS.filter(c=>gameLevel>1||c.type!=='ar-collect'));}
+function arBalance(){return getBal('Accounts Receivable',buildLedger());}
+function pullCard(deck,refill){
+  if(gameLevel>1&&!arBilled){arBilled=true;return AR_BILL_CARD;}
+  const canUse=c=>c.type!=='ar-collect'||arBalance()>=c.amount; // never collect more than is owed
+  if(!deck.some(canUse)){deck.length=0;deck.push(...refill());}
+  let i=deck.length-1; while(!canUse(deck[i]))i--;
+  return deck.splice(i,1)[0];
+}
+
 // PROPERTY MANAGEMENT CARDS
 const PROP_MGMT_CARDS=[
   // Equipment Repair (AP)
@@ -834,6 +1049,39 @@ function acctSelectHTML(id,lbl,val='',excludeClosing=false){
 }
 function sortByCOA(accts){return [...accts].sort((a,b)=>COA_ORDER.indexOf(a)-COA_ORDER.indexOf(b));}
 
+// HELPERS
+function money(n){return n<0?`-$${Math.abs(n).toLocaleString()}`:`$${n.toLocaleString()}`;}
+function stmtName(k){
+  const ifrs=accountingStandard==='ifrs';
+  if(k==='IS')return ifrs?'Statement of Profit or Loss':'Income Statement';
+  if(k==='BS')return ifrs?'Statement of Financial Position':'Balance Sheet';
+  return ifrs?'Statement of Changes in Equity':'Statement of Equity';
+}
+// Rewords US GAAP text when the game is set to IFRS. US GAAP text is returned unchanged.
+function stdText(t){
+  if(accountingStandard!=='ifrs')return t;
+  return t.replace('Net Income / (Net Loss)','Profit / (Loss) for the Period').replace(/Net Income/g,'Profit for the Period')
+    .replace(/net income/g,'profit for the period').replace(/a net loss/g,'a loss')
+    .replace(/Income Statement/g,stmtName('IS')).replace(/balance sheet/gi,stmtName('BS')).replace('calculate IS first','calculate profit first');
+}
+// Shows right/wrong in words and color. ok: true, false, or null to clear.
+function markRow(row,ok){
+  if(!row)return;
+  row.querySelectorAll('.row-mark').forEach(m=>m.remove());
+  row.classList.remove('row-ok','row-no');
+  if(ok===null)return;
+  row.classList.add(ok?'row-ok':'row-no');
+  const m=document.createElement('span'); m.className='row-mark '+(ok?'ok':'no'); m.textContent=ok?'\u2713 Correct':'\u2717 Check this';
+  const cell=row.tagName==='TR'?row.lastElementChild:(row.querySelector('.t-balance-inputs')||row);
+  cell.appendChild(m);
+}
+function focusModal(id){setTimeout(()=>document.querySelector(`#${id} .modal-btn`)?.focus(),50);}
+function enableRoll(){
+  const b=document.getElementById('roll-btn'); b.disabled=false;
+  const a=document.activeElement;
+  if(!a||a===document.body||a.offsetParent===null)b.focus({preventScroll:true});
+}
+
 // STATE
 let closingMethod='re';
 let accountingStandard='gaap';
@@ -895,9 +1143,9 @@ function coaName(displayName){
 function startGame(){
   const p1=document.getElementById('p1-name').value.trim();
   if(!p1){document.getElementById('p1-name').classList.add('error');document.getElementById('p1-name').focus();return;}
-  playerName=p1;
+  playerName=p1.replace(/[<>&"]/g,'');
   maxRounds=(gameLevel===1)?1:2;
-  riskDeck=shuffle(RISK_CARDS); ledgerDeck=shuffle(LEDGER_CARDS); propMgmtDeck=shuffle(PROP_MGMT_CARDS);
+  riskDeck=shuffle(RISK_CARDS); ledgerDeck=ledgerCards(); if(gameLevel>1){const c=ledgerDeck.splice(ledgerDeck.findIndex(x=>x.type==='ar-collect'),1)[0];ledgerDeck.splice(ledgerDeck.length-Math.floor(Math.random()*3),0,c);} propMgmtDeck=shuffle(PROP_MGMT_CARDS);
   gameTransactions.push({desc:`${playerName} opens books with $1,500 cash investment.`,
     entries:[{account:'Cash',debit:1500,credit:0},{account:'Common Stock',debit:0,credit:1500}],correct:true,pts:0,auto:true});
   document.getElementById('setup-screen').hidden=true;
@@ -920,26 +1168,36 @@ function buildBoard(){
     const pos=gp[sp.id]; const el=document.createElement('div');
     el.className=`space ${pos.side}${sp.group==='corner'?' corner':''}`;
     el.id=`space-${sp.id}`; el.style.gridRow=pos.row; el.style.gridColumn=pos.col;
-    el.setAttribute('aria-label',sp.name);
-    let inner='';
+        let inner='';
     if(sp.color&&STRIP[sp.color]) inner+=`<div class="color-dot ${STRIP[sp.color]}" aria-hidden="true"></div>`;
-    inner+=`<span class="space-icon" aria-hidden="true">${sp.icon}</span>`;
+    inner+=sp.id===0?'<span class="start-pill">START</span>':`<span class="space-icon" aria-hidden="true">${sp.icon}</span>`;
     inner+=`<span class="space-name">${sp.name}</span>`;
     if(sp.price>0) inner+=`<span class="space-price">$${sp.price}</span>`;
     el.innerHTML=inner; board.appendChild(el);
   });
   const center=document.createElement('div');
   center.className='board-center'; center.style.gridRow='2/11'; center.style.gridColumn='2/11';
-  center.innerHTML=`<div class="center-title">Boardwalk<br>Books LLC</div><div class="center-sub">Crestwood Heights</div><div class="center-sub" style="color:var(--violet);font-weight:700;margin-top:4px;">Accounting Cycle Game</div>`;
+  center.innerHTML=`<div class="center-title">Boardwalk<br>Books LLC</div><div class="center-sub">Crestwood Heights</div><div class="center-sub" style="color:var(--violet);font-weight:700;margin-top:4px;">Accounting Cycle Game</div>
+    <div class="center-loc" id="center-loc"></div>
+    <ul class="board-key" aria-label="Board key">
+      <li><span class="token-p1 key-pill">YOU</span> your space</li>
+      <li><span class="token-cpu key-pill">CPI</span> City Properties Inc.</li>
+      <li><span aria-hidden="true">📒</span> in a corner: you own it</li>
+      <li><span aria-hidden="true">🧮</span> in a corner: City Properties owns it</li>
+    </ul>`;
   board.appendChild(center); renderTokens();
 }
 
 function renderTokens(){
-  document.querySelectorAll('.token-p1,.token-cpu').forEach(t=>t.remove());
-  const pEl=document.getElementById(`space-${playerPos}`);
-  if(pEl){const t=document.createElement('span');t.className='token-p1';t.textContent='📒';t.setAttribute('aria-hidden','true');pEl.appendChild(t);}
-  const cEl=document.getElementById(`space-${cpuPos}`);
-  if(cEl){const t=document.createElement('span');t.className='token-cpu';t.textContent='🏢';t.setAttribute('aria-hidden','true');cEl.appendChild(t);}
+  document.querySelectorAll('.space .token-p1,.space .token-cpu').forEach(t=>t.remove());
+  document.querySelectorAll('.here-p1,.here-cpu').forEach(e=>e.classList.remove('here-p1','here-cpu'));
+  [[playerPos,'p1','YOU'],[cpuPos,'cpu','CPI']].forEach(([pos,who,label])=>{
+    const el=document.getElementById(`space-${pos}`); if(!el)return;
+    const t=document.createElement('span'); t.className='token-'+who; t.textContent=label; t.setAttribute('aria-hidden','true');
+    el.appendChild(t); el.classList.add('here-'+who);
+  });
+  const loc=document.getElementById('center-loc');
+  if(loc)loc.innerHTML=`You are on <strong>${SPACES[playerPos].name}</strong>`;
 }
 
 function renderOwnership(){
@@ -954,12 +1212,12 @@ function renderScoreboard(){
   document.getElementById('scoreboard').innerHTML=`
     <div class="score-card active-player">
       <span class="sc-name">📒 ${playerName}</span>
-      <span class="sc-cash">$${playerCash.toLocaleString()}</span>
+      <span class="sc-cash">${money(playerCash)}</span>
       <span class="sc-turn">YOUR TURN</span>
     </div>
     <div class="score-card">
       <span class="sc-name">🏢 City Properties Inc.</span>
-      <span class="sc-cash">$${cpuCash.toLocaleString()}</span>
+      <span class="sc-cash">${money(cpuCash)}</span>
       <span class="sc-turn">Opponent</span>
     </div>`;
 }
@@ -1037,7 +1295,7 @@ function handleProperty(sp){
         const dotColor=sp.color&&PROP_CSS[sp.color]?`var(${PROP_CSS[sp.color]})`:'#999';
         document.getElementById('decision-title').innerHTML=`<span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${dotColor};vertical-align:middle;margin-right:8px;"></span>Buy ${sp.name}?`;
         document.getElementById('decision-desc').innerHTML=`<strong>${sp.name}</strong> available for <strong>$${sp.price}</strong>. You have $${playerCash.toLocaleString()}.`;
-        document.getElementById('decision-overlay').classList.add('active');
+        document.getElementById('decision-overlay').classList.add('active');focusModal('decision-overlay');
       }
     } else {updateStatus(`${playerName} can't afford ${sp.name}.`);setTimeout(endTurn,1500);}
   } else if(owner==='player'){
@@ -1050,30 +1308,33 @@ function handleProperty(sp){
 }
 
 function handlePropMgmt(){
+  if(gameLevel>1&&!arBilled){arBilled=true;pendingPropCard=null;pendingCard=AR_BILL_CARD;showPropCard('Property Management',AR_BILL_CARD.text);return;}
   drawPropMgmtCard();
 }
 
 function drawPropMgmtCard(){
-  if(!propMgmtDeck.length) propMgmtDeck=fisherYates(PROP_MGMT_CARDS.slice());
+  if(!propMgmtDeck.length) propMgmtDeck=shuffle(PROP_MGMT_CARDS);
   pendingPropCard=propMgmtDeck.pop();
   const card=pendingPropCard;
+  showPropCard(card.tag,card.text+(card.type==='pm-deferred'?` Receive $${card.amount}.`:` $${card.amount} due.`));
+}
+function showPropCard(tag,text){
   const d=document.getElementById('card-display'); d.className='card-drawn pm';
-  document.getElementById('card-tag').textContent=card.tag;
+  document.getElementById('card-tag').textContent=tag;
   document.getElementById('card-title').textContent='Property Management';
   document.getElementById('card-icon').textContent='📋';
   document.getElementById('card-type').textContent='PROPERTY MANAGEMENT';
-  document.getElementById('card-text').textContent=card.text+(card.type==='pm-deferred'?` Receive $${card.amount}.`:` $${card.amount} due.`);
-  document.getElementById('card-overlay').classList.add('active');
+  document.getElementById('card-text').textContent=text;
+  document.getElementById('card-overlay').classList.add('active');focusModal('card-overlay');
 }
 
 function processPropMgmtCard(card){
-  document.getElementById('card-display').style.display='none';
   if(card.type==='pm-ap'){
     showJE({
       type:'pm-ap',
       desc:`<strong>${acctName(card.acct)}:</strong> ${card.text} Record the invoice for $${card.amount}. Credit: ${acctName('Accounts Payable')}.`,
       correctEntries:[{account:card.acct,debit:card.amount,credit:0},{account:coaName(acctName('Accounts Payable')),debit:0,credit:card.amount}],
-      onComplete:()=>{addToLog(`${card.acct}: $${card.amount} (on account)`);endTurn();}
+      onComplete:()=>{addToLog(`${acctName(card.acct)}: $${card.amount} (on account)`);endTurn();}
     });
   } else if(card.type==='pm-deferred'){
     showJE({
@@ -1089,9 +1350,15 @@ function handleUtility(sp){
   const owner=ownership[sp.id], amt=40;
   if(owner===undefined){
     if(playerCash>=sp.price){
+      if(gameLevel===1||gameLevel===3){
+        showJE({type:'buy',desc:`<strong>Purchase ${sp.name}:</strong> Record the purchase for $${sp.price} cash.`,
+          correctEntries:[{account:'Property Asset',debit:sp.price,credit:0},{account:'Cash',debit:0,credit:sp.price}],
+          onComplete:()=>{playerCash-=sp.price;ownership[sp.id]='player';renderOwnership();renderScoreboard();updatePropertiesList();addToLog(`Bought ${sp.name}: -$${sp.price}`);endTurn();}});
+      } else {
       document.getElementById('decision-title').innerHTML=`<span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:#777;vertical-align:middle;margin-right:8px;"></span>Buy ${sp.name}?`;
       document.getElementById('decision-desc').innerHTML=`<strong>${sp.name}</strong> available for <strong>$${sp.price}</strong>.`;
-      document.getElementById('decision-overlay').classList.add('active');
+      document.getElementById('decision-overlay').classList.add('active');focusModal('decision-overlay');
+      }
     } else {updateStatus(`Can't afford ${sp.name}.`);setTimeout(endTurn,1500);}
   } else if(owner==='player'){
     updateStatus(`You own ${sp.name}. No transaction.`);setTimeout(endTurn,1200);
@@ -1115,26 +1382,24 @@ function passProperty(){if(gameLevel===1||gameLevel===3){return;}document.getEle
 let pendingCard=null;
 let pendingPropCard=null;
 function drawRiskCard(){
-  if(!riskDeck.length) riskDeck=shuffle(RISK_CARDS);
-  pendingCard=riskDeck.pop();
+  pendingCard=pullCard(riskDeck,()=>shuffle(RISK_CARDS));
   const d=document.getElementById('card-display'); d.className='card-drawn';
   document.getElementById('card-tag').textContent='Risk Card';
   document.getElementById('card-title').textContent='Risk Card';
   document.getElementById('card-icon').textContent='🎲';
   document.getElementById('card-type').textContent='RISK CARD';
-  document.getElementById('card-text').textContent=pendingCard.text;
-  document.getElementById('card-overlay').classList.add('active');
+  document.getElementById('card-text').textContent=pendingCard.text.replace('Accounts Receivable',acctName('Accounts Receivable'));
+  document.getElementById('card-overlay').classList.add('active');focusModal('card-overlay');
 }
 function drawLedgerCard(){
-  if(!ledgerDeck.length) ledgerDeck=shuffle(LEDGER_CARDS);
-  pendingCard=ledgerDeck.pop();
+  pendingCard=pullCard(ledgerDeck,ledgerCards);
   const d=document.getElementById('card-display'); d.className='card-drawn cc';
   document.getElementById('card-tag').textContent='Ledger Card';
   document.getElementById('card-title').textContent='Ledger Card';
   document.getElementById('card-icon').textContent='📒';
   document.getElementById('card-type').textContent='LEDGER CARD';
-  document.getElementById('card-text').textContent=pendingCard.text;
-  document.getElementById('card-overlay').classList.add('active');
+  document.getElementById('card-text').textContent=pendingCard.text.replace('Accounts Receivable',acctName('Accounts Receivable'));
+  document.getElementById('card-overlay').classList.add('active');focusModal('card-overlay');
 }
 function acknowledgeCard(){
   document.getElementById('card-overlay').classList.remove('active');
@@ -1159,26 +1424,26 @@ function acknowledgeCard(){
     case 'supplies-credit': // FIX 2: Dr. Supplies (asset) / Cr. AP
       entries=[{account:'Supplies',debit:card.amount,credit:0},{account:'Accounts Payable',debit:0,credit:card.amount}];
       cashChange=0; suppliesOnBooks=true; break;
-    case 'ar-collect':{
-      // Guard: only collect AR if there is an actual AR balance to collect
-      const arLedger=buildLedger();
-      const arBal=arLedger['Accounts Receivable']?(arLedger['Accounts Receivable'].debit-arLedger['Accounts Receivable'].credit):0;
-      if(arBal<=0){
-        // No AR balance - convert to service revenue cash collection instead
-        entries=[{account:'Cash',debit:card.amount,credit:0},{account:'Service Revenue',debit:0,credit:card.amount}];
-        cardDesc='<strong>Card drawn:</strong> No outstanding receivables on file. Collected $'+card.amount+' cash for services rendered.';
-      } else {
-        entries=[{account:'Cash',debit:card.amount,credit:0},{account:acctName('Accounts Receivable'),debit:0,credit:card.amount}];
-      }
-      cashChange=card.amount; break;}
+    case 'ar-bill':
+      entries=[{account:'Accounts Receivable',debit:card.amount,credit:0},{account:'Service Revenue',debit:0,credit:card.amount}]; break;
+    case 'ar-collect':
+      entries=[{account:'Cash',debit:card.amount,credit:0},{account:'Accounts Receivable',debit:0,credit:card.amount}]; cashChange=card.amount; break;
   }
-  showJE({type:'card',desc:cardDesc||`<strong>Card drawn:</strong> ${card.text}`,correctEntries:entries,
-    onComplete:()=>{playerCash+=cashChange;renderScoreboard();addToLog(`Card: ${cashChange>=0?'+':''}$${cashChange}`);endTurn();}});
+  showJE({type:'card',desc:cardDesc||`<strong>Card drawn:</strong> ${card.text.replace('Accounts Receivable',acctName('Accounts Receivable'))}`,correctEntries:entries,
+    onComplete:()=>{playerCash+=cashChange;renderScoreboard();addToLog(card.type==='ar-bill'?`Billed client: $${card.amount} (on account)`:card.type==='supplies-credit'?`Supplies: $${card.amount} (on account)`:`Card: ${cashChange>0?'+':''}${money(cashChange)}`);endTurn();}});
 }
 
 // JE MODAL
 const JE_MAX=2;
 function showJE(config){
+  const cashOut=config.skipLedger?0:config.correctEntries.filter(e=>e.account==='Cash').reduce((t,e)=>t+e.credit,0);
+  if(cashOut>playerCash){
+    const loan=Math.ceil((cashOut-playerCash)/100)*100;
+    showJE({type:'loan',desc:`<strong>Short-term bank loan:</strong> You do not have enough cash for your next payment of $${cashOut}. The bank approves a loan of $${loan} and deposits it in your account today. Record the loan first.`,
+      correctEntries:[{account:'Cash',debit:loan,credit:0},{account:'Notes Payable',debit:0,credit:loan}],
+      onComplete:()=>{playerCash+=loan;renderScoreboard();addToLog(`Bank loan: +$${loan}`);showJE(config);}});
+    return;
+  }
   jeCorrectEntries=config.correctEntries; jeOnComplete=config.onComplete; jeCurrentAttempt=0;
   document.getElementById('je-desc').innerHTML=config.desc;
   document.getElementById('je-attempt-note').textContent=`Attempt 1 of ${JE_MAX}`;
@@ -1208,10 +1473,10 @@ function submitJE(){
   if(ok){
     const pts=jeCurrentAttempt===1?2:1;
     fb.className='je-feedback correct show';
-    fb.innerHTML=`<strong>Correct!</strong> Dr. ${drA} / Cr. ${crA} for $${drAmt}. (+${pts} pts)`;
+    fb.innerHTML=`<strong>Correct!</strong> Dr. ${acctName(drA)} / Cr. ${acctName(crA)} for $${drAmt}. (+${pts} pts)`;
     cycleScores.je+=pts;
     gameTransactions.push({desc:document.getElementById('je-desc').textContent,
-      entries:[{account:drA,debit:drAmt,credit:0},{account:crA,debit:0,credit:crAmt}],correct:true,pts});
+      entries:jeCorrectEntries,correct:true,pts});
     document.getElementById('je-submit-btn').style.display='none';
     document.getElementById('je-continue-btn').style.display='block';
     document.getElementById('je-continue-btn').focus();
@@ -1219,10 +1484,11 @@ function submitJE(){
     document.getElementById('je-attempt-note').textContent=`Attempt ${jeCurrentAttempt} of ${JE_MAX}`;
     if(jeCurrentAttempt>=JE_MAX){
       fb.className='je-feedback hint show';
-      fb.innerHTML=`<strong>Correct entry:</strong> Dr. ${expDr.account} $${expDr.debit} / Cr. ${expCr.account} $${expCr.credit}.`;
+      fb.innerHTML=`<strong>Correct entry:</strong> Dr. ${acctName(expDr.account)} $${expDr.debit} / Cr. ${acctName(expCr.account)} $${expCr.credit}.`;
       gameTransactions.push({desc:document.getElementById('je-desc').textContent,entries:jeCorrectEntries,correct:false,pts:0});
       document.getElementById('je-submit-btn').style.display='none';
       document.getElementById('je-continue-btn').style.display='block';
+      document.getElementById('je-continue-btn').focus();
     } else {
       fb.className='je-feedback wrong show';
       fb.innerHTML=`<strong>Not quite.</strong> ${drA!==expDr.account?'Check the debit account. ':''}${crA!==expCr.account?'Check the credit account. ':''}${Math.abs(drAmt-expDr.debit)>0.5||Math.abs(crAmt-expCr.credit)>0.5?'Check amounts. ':''}You have ${JE_MAX-jeCurrentAttempt} attempt(s) remaining.`;
@@ -1264,17 +1530,22 @@ function closeCPUModal(){
   if(window._cpuModalResolve){window._cpuModalResolve();window._cpuModalResolve=null;}
 }
 
+let cpuFinishing=false;
 async function runCPUTurn(){
   if(cpuRoundCount>=maxRounds){
-    document.getElementById('roll-btn').disabled=false;
+    enableRoll();
     updateStatus(`${playerName}'s turn. Roll the dice!`);
     return;
   }
-  await showCPUNotify('City Properties Inc. is taking their turn...');
+  if(playerRoundCount>=maxRounds){
+    updateStatus('You finished your rounds. City Properties Inc. is finishing theirs.');
+    if(!cpuFinishing){cpuFinishing=true;await showCPUNotify('You finished your rounds! City Properties Inc. will now finish theirs. Watch for rent if they land on your properties.');}
+  } else await showCPUNotify('City Properties Inc. is taking their turn...');
   const steps=cpuRoll();
   const oldPos=cpuPos, newPos=(oldPos+steps)%40, passedGO=(oldPos+steps)>=40;
   cpuPos=newPos; renderTokens();
-  if(passedGO){cpuRoundCount++;cpuCash+=200;renderScoreboard();await showCPUNotify(`City Properties Inc. passed GO and collected $200.`);}
+  if(passedGO){cpuRoundCount++;cpuCash+=200;renderScoreboard();await showCPUNotify(`City Properties Inc. ${newPos===0?'landed on':'passed'} Fiscal Year Start and collected $200.`);}
+  if(newPos===0){afterCPUTurn();return;} // already paid and counted above
   await processCPUSpace(SPACES[newPos]);
 }
 
@@ -1287,7 +1558,7 @@ async function processCPUSpace(sp){
         renderOwnership(); renderScoreboard(); addToLog(`🏢 CPI bought ${sp.name}`);
         await showCPUNotify(`City Properties Inc. purchased ${sp.name} for $${sp.price}.`);
       } else {
-        await showCPUNotify(`City Properties Inc. landed on ${sp.name} but can't afford it ($${cpuCash} available).`);
+        await showCPUNotify(`City Properties Inc. landed on ${sp.name} but can't afford it (${money(cpuCash)} available).`);
       }
     } else if(owner==='player'){
       cpuCash-=sp.rent; renderScoreboard();
@@ -1303,15 +1574,15 @@ async function processCPUSpace(sp){
   } else if(sp.type==='tax'){cpuCash-=100;renderScoreboard();await showCPUNotify(`City Properties Inc. paid $100 in taxes.`);}
   else if(sp.type==='luxtax'){cpuCash-=75;renderScoreboard();await showCPUNotify(`City Properties Inc. paid $75 luxury tax.`);}
   else if(sp.type==='gotojail'){cpuPos=10;renderTokens();await showCPUNotify(`City Properties Inc. is under IRS Audit!`);}
-  else if(sp.type==='go'){cpuCash+=200;cpuRoundCount++;renderScoreboard();await showCPUNotify(`City Properties Inc. landed on GO. Collected $200.`);}
-  else if(sp.type==='chance'||sp.type==='cc'){await showCPUNotify(`City Properties Inc. drew a ${sp.type==='risk'?'Risk':'Ledger'} card.`);}
+  else if(sp.type==='risk'||sp.type==='ledger'){await showCPUNotify(`City Properties Inc. drew a ${sp.type==='risk'?'Risk':'Ledger'} card.`);}
   else {await showCPUNotify(`City Properties Inc. landed on ${sp.name}.`);}
   afterCPUTurn();
 }
 
 function afterCPUTurn(){
   if(playerRoundCount>=maxRounds&&cpuRoundCount>=maxRounds){startCycle();return;}
-  document.getElementById('roll-btn').disabled=false;
+  if(playerRoundCount>=maxRounds){runCPUTurn();return;} // no extra laps for the student
+  enableRoll();
   updateStatus(`${playerName}'s turn. Roll the dice!`);
   renderScoreboard();
 }
@@ -1346,7 +1617,9 @@ function startCycle(){
   const suppliesBal=Math.abs(getBal('Supplies',ledger));
   // FIX 3: 70% of supplies balance consumed
   adjSuppliesUsed=suppliesBal>0?Math.round(suppliesBal*0.70):0;
-  cycleScores.je=Math.min(cycleScores.je,20);
+  // Scale gameplay to 20 by the number of transactions this student actually got
+  const played=gameTransactions.filter(t=>!t.auto);
+  cycleScores.je=played.length?Math.round(20*played.reduce((s,t)=>s+t.pts,0)/(2*played.length)):0;
   currentCyclePhase=1; buildPips(); renderPhase(1);
 }
 
@@ -1363,9 +1636,10 @@ function buildPips(){
 function updatePips(active){
   for(let i=1;i<=7;i++){
     const pip=document.getElementById(`pip-${i}`); if(!pip)return;
-    if(i<active){pip.className='pip complete';pip.onclick=()=>goBackTo(i);pip.setAttribute('role','button');pip.setAttribute('tabindex','0');}
-    else if(i===active){pip.className='pip active';pip.removeAttribute('role');pip.removeAttribute('tabindex');pip.onclick=null;}
-    else{pip.className='pip locked';pip.removeAttribute('role');pip.removeAttribute('tabindex');pip.onclick=null;}
+    pip.setAttribute('aria-label',`Phase ${i}: ${PHASE_NAMES[i-1]}, ${i<active?'complete, go back':i===active?'current phase':'locked'}`);
+    if(i<active){pip.className='pip complete';pip.onclick=()=>goBackTo(i);pip.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();goBackTo(i);}};pip.setAttribute('role','button');pip.setAttribute('tabindex','0');}
+    else if(i===active){pip.className='pip active';pip.setAttribute('role','img');pip.removeAttribute('tabindex');pip.onclick=null;pip.onkeydown=null;}
+    else{pip.className='pip locked';pip.setAttribute('role','img');pip.removeAttribute('tabindex');pip.onclick=null;pip.onkeydown=null;}
     if(i<7){const l=document.getElementById(`pip-line-${i}`);if(l)l.className='pip-line'+(i<active?' lit':'');}
   }
 }
@@ -1392,6 +1666,8 @@ function tbRefModalGoBack(){
 }
 // Saved input data per phase for pip navigation
 const savedPhaseInputs={};
+let renderedPhase=0; // the phase on screen now; currentCyclePhase has already moved on when we save
+const phaseDone={};
 
 function saveCurrentPhaseInputs(){
   const main=document.getElementById('cycle-main');
@@ -1399,7 +1675,7 @@ function saveCurrentPhaseInputs(){
   const inputs=main.querySelectorAll('input,select');
   const data={};
   inputs.forEach(el=>{if(el.id)data[el.id]=el.value;});
-  savedPhaseInputs[currentCyclePhase]=data;
+  if(renderedPhase)savedPhaseInputs[renderedPhase]=data;
 }
 
 function restorePhaseInputs(phase){
@@ -1415,7 +1691,11 @@ function renderPhase(phase){
   saveCurrentPhaseInputs(); // save before wiping
   updatePips(phase); document.getElementById('cycle-main').innerHTML=''; window.scrollTo({top:0,behavior:'smooth'});
   switch(phase){case 1:p1();break;case 2:p2();break;case 3:p3();break;case 4:p4();break;case 5:p5();break;case 6:p6();break;case 7:p7();break;}
+  renderedPhase=phase;
   restorePhaseInputs(phase); // restore after rendering
+  showDonePhase(phase);
+  if(phase===6&&document.getElementById('is-amt-0')?.value)computeIS();
+  const h=document.querySelector('#cycle-main h2'); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
 }
 
 // LEDGER
@@ -1429,9 +1709,9 @@ function getSortedAccounts(ledger){return sortByCOA(Object.keys(ledger));}
 
 function buildJETable(){
   const txns=gameTransactions;
-  const rows=txns.map((tx,i)=>`<tr><td>${i+1}</td><td style="font-size:.875rem;">${tx.desc}</td><td>${tx.entries.filter(e=>e.debit>0).map(e=>e.account).join('<br>')}</td><td style="text-align:right;">${tx.entries.filter(e=>e.debit>0).map(e=>`$${e.debit.toLocaleString()}`).join('<br>')}</td><td>${tx.entries.filter(e=>e.credit>0).map(e=>e.account).join('<br>')}</td><td style="text-align:right;">${tx.entries.filter(e=>e.credit>0).map(e=>`$${e.credit.toLocaleString()}`).join('<br>')}</td></tr>`).join('');
+  const rows=txns.map((tx,i)=>`<tr><td>${i+1}</td><td style="font-size:.875rem;">${tx.desc}</td><td>${tx.entries.filter(e=>e.debit>0).map(e=>acctName(e.account)).join('<br>')}</td><td style="text-align:right;">${tx.entries.filter(e=>e.debit>0).map(e=>`$${e.debit.toLocaleString()}`).join('<br>')}</td><td>${tx.entries.filter(e=>e.credit>0).map(e=>acctName(e.account)).join('<br>')}</td><td style="text-align:right;">${tx.entries.filter(e=>e.credit>0).map(e=>`$${e.credit.toLocaleString()}`).join('<br>')}</td></tr>`).join('');
   const tot=txns.reduce((s,tx)=>s+tx.entries.reduce((ss,e)=>ss+e.debit,0),0);
-  return`<table class="ledger-table" aria-label="Journal entries"><thead><tr><th>#</th><th>Description</th><th>Dr Account</th><th style="text-align:right;">Dr</th><th>Cr Account</th><th style="text-align:right;">Cr</th></tr></thead><tbody>${rows}</tbody><tr class="total-row"><td colspan="3">Totals</td><td style="text-align:right;">$${tot.toLocaleString()}</td><td></td><td style="text-align:right;">$${tot.toLocaleString()}</td></tr></table>`;
+  return`<table class="ledger-table tx-table" aria-label="Journal entries"><thead><tr><th>#</th><th>Description</th><th>Dr Account</th><th style="text-align:right;">Dr</th><th>Cr Account</th><th style="text-align:right;">Cr</th></tr></thead><tbody>${rows}</tbody><tr class="total-row"><td colspan="3">Totals</td><td style="text-align:right;">$${tot.toLocaleString()}</td><td></td><td style="text-align:right;">$${tot.toLocaleString()}</td></tr></table>`;
 }
 function viewerToggle(panelId,btnId,openLabel,closeLabel){
   const panel=document.getElementById(panelId),btn=document.getElementById(btnId); if(!panel||!btn)return;
@@ -1441,7 +1721,7 @@ function viewerToggle(panelId,btnId,openLabel,closeLabel){
 // PHASE 1
 function p1(){
   vaultAnswers[1]=gameTransactions.length;
-  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 1: Journal Entry Summary</h2></div><div class="phase-num-badge">1</div></div><div class="phase-card-body"><div class="phase-note"><strong>Review:</strong> Every transaction recorded during your two rounds. Each entry has equal debits and credits.</div>${buildJETable()}${buildCheck(1,'How many separate journal entries are listed above? (Count numbered rows only, not the total row.)')}</div></div>`;
+  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 1: Journal Entry Summary</h2></div><div class="phase-num-badge">1</div></div><div class="phase-card-body"><div class="phase-note"><strong>Review:</strong> Every transaction recorded during the game. Each entry has equal debits and credits.</div>${buildJETable()}${buildCheck(1,'How many separate journal entries are listed above? (Count numbered rows only, not the total row.)')}</div></div>`;
   buildBar(1);
 }
 
@@ -1450,7 +1730,7 @@ function p2(){
   const ledger=buildLedger(), accounts=getSortedAccounts(ledger);
   const tAccounts=accounts.map(acct=>{
     const d=ledger[acct], safeId=acct.replace(/[\s\/]/g,'_');
-    return`<div class="t-account"><div class="t-account-name">${acctName(acct)}</div><div class="t-account-body"><div class="t-col"><span class="t-col-label">Debit</span>${d.debit>0?`<span class="t-col-val">$${d.debit.toLocaleString()}</span>`:'<span class="t-col-val" style="color:#ccc;">-</span>'}</div><div class="t-col"><span class="t-col-label">Credit</span>${d.credit>0?`<span class="t-col-val">$${d.credit.toLocaleString()}</span>`:'<span class="t-col-val" style="color:#ccc;">-</span>'}</div><div class="t-balance-row"><span class="t-balance-label">Balance:</span><div class="t-balance-inputs"><input type="number" class="t-balance-input" id="tb-${safeId}" min="0" placeholder="$?" aria-label="${acct} balance"><select class="dc-select" id="dc-${safeId}" aria-label="${acct} Dr or Cr"><option value="">Dr/Cr?</option><option value="Dr">Dr (Debit)</option><option value="Cr">Cr (Credit)</option></select></div></div></div></div>`;
+    return`<div class="t-account"><div class="t-account-name">${acctName(acct)}</div><div class="t-account-body"><div class="t-col"><span class="t-col-label">Debit</span>${d.debit>0?`<span class="t-col-val">$${d.debit.toLocaleString()}</span>`:'<span class="t-col-val" style="color:#595959;">-</span>'}</div><div class="t-col"><span class="t-col-label">Credit</span>${d.credit>0?`<span class="t-col-val">$${d.credit.toLocaleString()}</span>`:'<span class="t-col-val" style="color:#595959;">-</span>'}</div><div class="t-balance-row"><span class="t-balance-label">Balance:</span><div class="t-balance-inputs"><input type="number" class="t-balance-input" id="tb-${safeId}" min="0" placeholder="$?" aria-label="${acctName(acct)} balance"><select class="dc-select" id="dc-${safeId}" aria-label="${acctName(acct)} Dr or Cr"><option value="">Dr/Cr?</option><option value="Dr">Dr (Debit)</option><option value="Cr">Cr (Credit)</option></select></div></div></div></div>`;
   }).join('');
   // FIX: use actual balance direction, not assumed normal side
   // An account only counts as debit-normal if its actual balance is positive (debit side)
@@ -1466,7 +1746,7 @@ function p2(){
 // PHASE 3
 function p3(){
   const ledger=buildLedger(), accounts=getSortedAccounts(ledger);
-  const rows=accounts.map(acct=>{const safeId=acct.replace(/[\s\/]/g,'_');return`<tr><td style="color:var(--ink);">${acctName(acct)}</td><td style="text-align:center;"><input type="number" class="tb-input" id="utb-dr-${safeId}" placeholder="" min="0" aria-label="${acct} debit"></td><td style="text-align:center;"><input type="number" class="tb-input" id="utb-cr-${safeId}" placeholder="" min="0" aria-label="${acct} credit"></td></tr>`;}).join('');
+  const rows=accounts.map(acct=>{const safeId=acct.replace(/[\s\/]/g,'_');return`<tr><td style="color:var(--ink);">${acctName(acct)}</td><td style="text-align:center;"><input type="number" class="tb-input" id="utb-dr-${safeId}" placeholder="" min="0" aria-label="${acctName(acct)} debit"></td><td style="text-align:center;"><input type="number" class="tb-input" id="utb-cr-${safeId}" placeholder="" min="0" aria-label="${acctName(acct)} credit"></td></tr>`;}).join('');
   // Use actual balance direction for trial balance totals
   const totalDr=accounts.reduce((s,a)=>{
     const bal=getBal(a,ledger);
@@ -1480,8 +1760,8 @@ function p3(){
   // Vault answer matches corrected totalDr calculation above
   vaultAnswers[3]=Math.round(totalDr);
   savedUTBData={ledger:JSON.parse(JSON.stringify(ledger)),accounts:[...accounts],totalDr};
-  const balTable='<table class="ledger-table"><thead><tr><th>Account</th><th style="text-align:right;">Balance</th></tr></thead><tbody>'+accounts.map(a=>`<tr><td>${a}</td><td style="text-align:right;">$${Math.abs(getBal(a,ledger)).toLocaleString()}</td></tr>`).join('')+'</tbody></table>';
-  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 3: Unadjusted Trial Balance</h2></div><div class="phase-num-badge">3</div></div><div class="phase-card-body"><div class="phase-note"><strong>Your task:</strong> Enter each account balance in the correct Debit or Credit column. Leave the other column blank. Totals should be equal.</div><button class="viewer-btn" id="p3-lb-btn" aria-expanded="false" onclick="viewerToggle('p3-lb-panel','p3-lb-btn','📊 View Phase 2 Ledger Balances','📊 Hide Ledger Balances')">📊 View Phase 2 Ledger Balances</button><div class="viewer-panel" id="p3-lb-panel"><h4>Ledger Balances (Phase 2)</h4>${balTable}</div><p class="fs-section-header" style="margin-top:12px;">Boardwalk Books LLC &mdash; Unadjusted Trial Balance</p><table class="tb-table" aria-label="Unadjusted trial balance"><thead><tr><th>Account</th><th>Debit ($)</th><th>Credit ($)</th></tr></thead><tbody>${rows}</tbody><tr class="total-row"><td style="color:white;">TOTALS</td><td><input type="number" class="tb-total-input" id="utb-total-dr" placeholder="Total Dr" aria-label="Total debits" oninput="checkTBBal()"></td><td><input type="number" class="tb-total-input" id="utb-total-cr" placeholder="Total Cr" aria-label="Total credits" oninput="checkTBBal()"></td></tr></table><div id="tb-bal-msg" style="font-size:.875rem;text-align:center;margin-bottom:10px;min-height:20px;"></div>${buildCheck(3,'What is the total of the Debit column on your unadjusted trial balance? (Whole dollar amount.)')}</div></div>`;
+  const balTable='<table class="ledger-table"><thead><tr><th>Account</th><th style="text-align:right;">Balance</th></tr></thead><tbody>'+accounts.map(a=>`<tr><td>${acctName(a)}</td><td style="text-align:right;">$${Math.abs(getBal(a,ledger)).toLocaleString()}</td></tr>`).join('')+'</tbody></table>';
+  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 3: Unadjusted Trial Balance</h2></div><div class="phase-num-badge">3</div></div><div class="phase-card-body"><div class="phase-note"><strong>Your task:</strong> Enter each account balance in the correct Debit or Credit column. Leave the other column blank. Totals should be equal.</div><button class="viewer-btn" id="p3-lb-btn" aria-expanded="false" onclick="viewerToggle('p3-lb-panel','p3-lb-btn','📊 View Phase 2 Ledger Balances','📊 Hide Ledger Balances')">📊 View Phase 2 Ledger Balances</button><div class="viewer-panel" id="p3-lb-panel"><h4>Ledger Balances (Phase 2)</h4>${balTable}</div><p class="fs-section-header" style="margin-top:12px;">Boardwalk Books LLC: Unadjusted Trial Balance</p><table class="tb-table" aria-label="Unadjusted trial balance"><thead><tr><th>Account</th><th>Debit ($)</th><th>Credit ($)</th></tr></thead><tbody>${rows}</tbody><tr class="total-row"><td style="color:white;">TOTALS</td><td><input type="number" class="tb-total-input" id="utb-total-dr" placeholder="Total Dr" aria-label="Total debits" oninput="checkTBBal()"></td><td><input type="number" class="tb-total-input" id="utb-total-cr" placeholder="Total Cr" aria-label="Total credits" oninput="checkTBBal()"></td></tr></table><div id="tb-bal-msg" style="font-size:.875rem;text-align:center;margin-bottom:10px;min-height:20px;"></div>${buildCheck(3,'What is the total of the Debit column on your unadjusted trial balance? (Whole dollar amount.)')}</div></div>`;
   buildBar(3);
 }
 function checkTBBal(){
@@ -1498,7 +1778,7 @@ function p4(){
   if(adjSuppliesUsed>0) savedAdjEntries.push({debit:'Supplies Expense',credit:'Supplies',amount:adjSuppliesUsed,label:'Supplies used (70% of Supplies balance)'});
   vaultAnswers[4]=adjDepreciation; // depreciation amount only - check question asks for this specifically
   const suppliesBlock=adjSuppliesUsed>0?`<div class="phase-note" style="margin-top:10px;background:#fff3e0;border-left-color:var(--orange);"><strong>Supplies Used:</strong> You purchased supplies on account during the game. 70% were consumed this period. Record: Debit Supplies Expense / Credit Supplies for <strong>$${adjSuppliesUsed}</strong>.</div><div class="closing-block"><span class="closing-title">Adjusting Entry 2: Supplies Used</span><div class="closing-row"><span class="closing-label">Debit:</span>${acctSelectHTML('adj2-dr','Supplies debit')}<input type="number" class="closing-amt" id="adj2-dr-amt" placeholder="$" min="0"></div><div class="closing-row"><span class="closing-label">Credit:</span>${acctSelectHTML('adj2-cr','Supplies credit')}<input type="number" class="closing-amt" id="adj2-cr-amt" placeholder="$" min="0"></div></div>`:'';
-  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 4: Adjusting Entries</h2></div><div class="phase-num-badge">4</div></div><div class="phase-card-body"><div class="phase-note"><strong>Depreciation:</strong> $50 per property you own. You own <strong>${propCount}</strong> = <strong>$${adjDepreciation}</strong>. Record: Debit Depreciation Expense / Credit Accumulated Depreciation.</div><div class="closing-block"><span class="closing-title">Adjusting Entry 1: Depreciation</span><div class="closing-row"><span class="closing-label">Debit:</span>${acctSelectHTML('adj1-dr','Depreciation debit')}<input type="number" class="closing-amt" id="adj1-dr-amt" placeholder="$" min="0"></div><div class="closing-row"><span class="closing-label">Credit:</span>${acctSelectHTML('adj1-cr','Depreciation credit')}<input type="number" class="closing-amt" id="adj1-cr-amt" placeholder="$" min="0"></div></div>${suppliesBlock}${buildCheck(4,'What is the dollar amount of the depreciation adjusting entry? (Enter just the debit amount for Depreciation Expense. Whole dollar amount.)')}</div></div>`;
+  document.getElementById('cycle-main').innerHTML=`<div class="phase-card"><div class="phase-card-header"><div><h2>Phase 4: Adjusting Entries</h2></div><div class="phase-num-badge">4</div></div><div class="phase-card-body"><div class="phase-note"><strong>Depreciation:</strong> $50 per property you own. You own <strong>${propCount}</strong> = <strong>$${adjDepreciation}</strong>. ${propCount?'Record: Debit Depreciation Expense / Credit Accumulated Depreciation.':'There is no depreciation this period, so leave the entry blank and answer 0 below.'}</div><div class="closing-block"><span class="closing-title">Adjusting Entry 1: Depreciation</span><div class="closing-row"><span class="closing-label">Debit:</span>${acctSelectHTML('adj1-dr','Depreciation debit')}<input type="number" class="closing-amt" id="adj1-dr-amt" placeholder="$" min="0"></div><div class="closing-row"><span class="closing-label">Credit:</span>${acctSelectHTML('adj1-cr','Depreciation credit')}<input type="number" class="closing-amt" id="adj1-cr-amt" placeholder="$" min="0"></div></div>${suppliesBlock}${buildCheck(4,'What is the dollar amount of the depreciation adjusting entry? (Enter just the debit amount for Depreciation Expense. Whole dollar amount.)')}</div></div>`;
   buildBar(4);
 }
 
@@ -1534,11 +1814,11 @@ function p5(){
     const adj=adjNames.has(acct);
     const safeId=acct.replace(/[\s\/]/g,'_');
     const hl=adj?' style="background:#fff9e6;"':'';
-    const adjTag=adj?' <em style="font-size:.75rem;color:#888;">(adjusted)</em>':'';
+    const adjTag=adj?' <em style="font-size:.75rem;color:#595959;">(adjusted)</em>':'';
     return`<tr${hl}>
       <td style="color:var(--ink);">${acctName(acct)}${adjTag}</td>
-      <td style="text-align:center;"><input type="number" class="tb-input" id="atb-dr-${safeId}" min="0" placeholder="" aria-label="${acct} debit"></td>
-      <td style="text-align:center;"><input type="number" class="tb-input" id="atb-cr-${safeId}" min="0" placeholder="" aria-label="${acct} credit"></td>
+      <td style="text-align:center;"><input type="number" class="tb-input" id="atb-dr-${safeId}" min="0" placeholder="" aria-label="${acctName(acct)} debit"></td>
+      <td style="text-align:center;"><input type="number" class="tb-input" id="atb-cr-${safeId}" min="0" placeholder="" aria-label="${acctName(acct)} credit"></td>
     </tr>`;
   }).join('');
 
@@ -1549,12 +1829,12 @@ function p5(){
   document.getElementById('cycle-main').innerHTML=`<div class="phase-card">
     <div class="phase-card-header"><div><h2>Phase 5: Adjusted Trial Balance</h2></div><div class="phase-num-badge">5</div></div>
     <div class="phase-card-body">
-      <div class="phase-note"><strong>Your task:</strong> Using your adjusting entries, enter the updated balance for each account in the correct Debit or Credit column. Yellow rows were affected by adjusting entries. Grayed cells are locked to the correct column based on each account's normal balance.</div>
+      <div class="phase-note"><strong>Your task:</strong> Using your adjusting entries, enter the updated balance for each account in the correct Debit or Credit column. Accounts labeled (adjusted) were affected by adjusting entries.</div>
       <button class="viewer-btn" id="p5-utb-btn" aria-expanded="false" onclick="viewerToggle('p5-utb-panel','p5-utb-btn','📋 View Unadjusted TB','📋 Hide Unadjusted TB')">📋 View Unadjusted Trial Balance</button>
       <button class="viewer-btn" id="p5-adj-btn" aria-expanded="false" onclick="viewerToggle('p5-adj-panel','p5-adj-btn','📝 View Adjusting Entries','📝 Hide Adjusting Entries')">📝 View Adjusting Entries</button>
       <div class="viewer-panel" id="p5-utb-panel"><h4>Unadjusted Trial Balance (Phase 3)</h4>${utbHTML}</div>
       <div class="viewer-panel" id="p5-adj-panel"><h4>Adjusting Entries (Phase 4)</h4>${adjHTML}</div>
-      <p class="fs-section-header" style="margin-top:12px;">Boardwalk Books LLC &mdash; Adjusted Trial Balance</p>
+      <p class="fs-section-header" style="margin-top:12px;">Boardwalk Books LLC: Adjusted Trial Balance</p>
       <table class="tb-table" aria-label="Adjusted trial balance">
         <thead><tr><th>Account</th><th>Debit ($)</th><th>Credit ($)</th></tr></thead>
         <tbody>${rows}</tbody>
@@ -1641,15 +1921,15 @@ function p6(){
   let isRows='';
   for(let i=0;i<isRowCount;i++){
     isRows+=`<tr id="is-row-${i}">
-      <td>${fsDropdown(`is-dd-${i}`,'Income Statement account')}</td>
-      <td><input type="number" class="fs-stmt-amt" id="is-amt-${i}" min="0" placeholder="$" aria-label="Income Statement row ${i+1} amount"></td>
+      <td>${fsDropdown(`is-dd-${i}`,stdText('Income Statement account'))}</td>
+      <td><input type="number" class="fs-stmt-amt" id="is-amt-${i}" min="0" placeholder="$" aria-label="${stmtName('IS')} row ${i+1} amount"></td>
     </tr>`;
   }
 
   // Build RE rows (fixed structure: Dividends as only dropdown, rest computed)
   const reRows=`
     <tr><td style="color:var(--ink);font-weight:700;">Beginning Retained Earnings</td><td style="color:var(--ink);text-align:right;">$0</td></tr>
-    <tr><td style="color:var(--ink);font-weight:700;">Add: Net Income <em style="font-size:.75rem;color:#555;">(from Income Statement)</em></td><td style="color:var(--ink);text-align:right;" id="re-ni-display">calculate IS first</td></tr>
+    <tr><td style="color:var(--ink);font-weight:700;">${stdText('Add: Net Income')} <em style="font-size:.75rem;color:#555;">(from ${stmtName('IS')})</em></td><td style="color:var(--ink);text-align:right;" id="re-ni-display">${stdText('calculate IS first')}</td></tr>
     <tr id="re-div-row">
       <td>${fsDropdown('re-dd-0','RE statement account')}</td>
       <td><input type="number" class="fs-stmt-amt" id="re-amt-0" min="0" placeholder="$" aria-label="RE dividends amount" oninput="updateREEnding()"></td>
@@ -1683,14 +1963,14 @@ function p6(){
   for(let i=0;i<liabEqRowCount;i++){
     liabEqRows+=`<tr id="bsle-row-${i}">
       <td>${fsDropdown(`bsle-dd-${i}`,'Liability or Equity account')}</td>
-      <td><input type="number" class="fs-stmt-amt" id="bsle-amt-${i}" min="0" placeholder="$" aria-label="Liability/Equity row ${i+1} amount"></td>
+      <td><input type="number" class="fs-stmt-amt" id="bsle-amt-${i}" placeholder="$" aria-label="Liability/Equity row ${i+1} amount"></td>
     </tr>`;
   }
 
   document.getElementById('cycle-main').innerHTML=`<div class="phase-card">
     <div class="phase-card-header"><div><h2>Phase 6: Financial Statements</h2></div><div class="phase-num-badge">6</div></div>
     <div class="phase-card-body">
-      <div class="phase-note"><strong>Your task:</strong> Use the dropdowns to select the correct account for each row on each financial statement. Then enter the dollar amount. When all three statements are complete, click <strong>Check All Statements</strong>.</div>
+      <div class="phase-note"><strong>Your task:</strong> Use the dropdowns to select the correct account for each row on each financial statement. Then enter the dollar amount (enter a Retained Earnings deficit as a negative number). When all three statements are complete, click <strong>Check All Statements</strong>. The ${stmtName('IS')} has a spare row. Leave any row you do not need blank and it will not count against you. If there were no dividends, leave that row blank too.</div>
 
       <button class="viewer-btn" id="p6-atb-btn" aria-expanded="false" onclick="viewerToggle('p6-atb-panel','p6-atb-btn','📋 View Adjusted Trial Balance','📋 Hide Adjusted Trial Balance')">📋 View Adjusted Trial Balance</button>
       <div class="viewer-panel" id="p6-atb-panel"><h4>Adjusted Trial Balance (Phase 5)</h4>${atbViewHTML}</div>
@@ -1698,13 +1978,13 @@ function p6(){
       <!-- INCOME STATEMENT -->
       <div class="fs-stmt-block">
         <div class="fs-stmt-title">${accountingStandard==='ifrs'?'Statement of Profit or Loss':'Income Statement'}</div>
-        <table class="fs-stmt-table" aria-label="Income Statement">
+        <table class="fs-stmt-table" aria-label="${stmtName('IS')}">
           <thead><tr><th>Account</th><th style="text-align:right;">Amount ($)</th></tr></thead>
           <tbody>${isRows}</tbody>
-          <tr class="fs-total-row"><td style="font-weight:700;">Net Income / (Net Loss)</td><td style="text-align:right;font-weight:700;" id="is-ni-computed">--</td></tr>
+          <tr class="fs-total-row"><td style="font-weight:700;">${stdText('Net Income / (Net Loss)')}</td><td style="text-align:right;font-weight:700;" id="is-ni-computed">--</td></tr>
         </table>
-        <button class="fs-calc-btn" onclick="computeIS()">Calculate Net Income</button>
-        <div class="je-feedback" id="is-calc-feedback"></div>
+        <button class="fs-calc-btn" onclick="computeIS()">${stdText('Calculate Net Income')}</button>
+        <div class="je-feedback" id="is-calc-feedback" aria-live="polite" aria-atomic="true"></div>
       </div>
 
       <!-- STATEMENT OF RETAINED EARNINGS -->
@@ -1721,7 +2001,7 @@ function p6(){
         <div class="fs-stmt-title">${accountingStandard==='ifrs'?'Statement of Financial Position':'Balance Sheet'}</div>
 
         <p style="font-family:'Bungee',cursive;font-size:.875rem;color:var(--violet);padding:8px 14px 4px;margin:0;background:#f0f2ff;border-bottom:1px solid #dde;">ASSETS</p>
-        <table class="fs-stmt-table" aria-label="Balance Sheet Assets">
+        <table class="fs-stmt-table" aria-label="${stmtName('BS')} Assets">
           <thead><tr><th>Account</th><th style="text-align:right;">Amount ($)</th></tr></thead>
           <tbody>${assetRows}</tbody>
           <tr class="fs-total-row">
@@ -1731,7 +2011,7 @@ function p6(){
         </table>
 
         <p style="font-family:'Bungee',cursive;font-size:.875rem;color:var(--violet);padding:8px 14px 4px;margin:0;background:#f0f2ff;border-bottom:1px solid #dde;">LIABILITIES AND EQUITY</p>
-        <table class="fs-stmt-table" aria-label="Balance Sheet Liabilities and Equity">
+        <table class="fs-stmt-table" aria-label="${stmtName('BS')} Liabilities and Equity">
           <thead><tr><th>Account</th><th style="text-align:right;">Amount ($)</th></tr></thead>
           <tbody>${liabEqRows}</tbody>
           <tr class="fs-total-row">
@@ -1741,20 +2021,20 @@ function p6(){
           <tr><td colspan="2" style="text-align:center;padding:8px;font-weight:700;" id="bs-balance-check"></td></tr>
         </table>
 
-        <button class="fs-calc-btn" onclick="computeBS()">Calculate Balance Sheet Totals</button>
-        <div class="je-feedback" id="bs-calc-feedback"></div>
+        <button class="fs-calc-btn" onclick="computeBS()">${stdText('Calculate Balance Sheet Totals')}</button>
+        <div class="je-feedback" id="bs-calc-feedback" aria-live="polite" aria-atomic="true"></div>
       </div>
 
       <!-- CHECK ALL -->
       <div style="text-align:center;margin:18px 0 8px;">
         <button class="fs-submit-btn" onclick="checkAllStatements()">Check All Statements</button>
       </div>
-      <div class="je-feedback" id="fs-all-feedback"></div>
+      <div class="je-feedback" id="fs-all-feedback" aria-live="polite" aria-atomic="true"></div>
       <div style="text-align:center;margin:10px 0 0;" id="fs-next-wrap" hidden>
         <button class="next-phase-btn" style="display:inline-block;" onclick="advanceTo(7)">Proceed to Closing Entries &rarr;</button>
       </div>
 
-      ${buildCheck(6,'What is Net Income on your Income Statement? (Whole dollar amount. If a net loss, enter 0.)')}
+      ${buildCheck(6,stdText('What is Net Income on your Income Statement? (Whole dollar amount. If it is a net loss, enter a negative number, such as -50.)'))}
     </div>
   </div>`;
   buildBar(6);
@@ -1782,7 +2062,7 @@ function computeIS(){
   updateREEnding();
   const fb=document.getElementById('is-calc-feedback');
   fb.className='je-feedback correct show';
-  fb.textContent=`Net Income calculated: ${ni>=0?'$'+ni.toLocaleString():'($'+Math.abs(ni).toLocaleString()+')'}. This has been added to your Statement of Retained Earnings.`;
+  fb.textContent=`${stdText('Net Income')} calculated: ${ni>=0?'$'+ni.toLocaleString():'($'+Math.abs(ni).toLocaleString()+')'}. This has been added to your Statement of Retained Earnings.`;
 }
 
 function updateREEnding(){
@@ -1819,18 +2099,18 @@ function computeBS(){
     if(LIABS.includes(acct)||EQ.includes(acct)) totalLE+=amt;
   }
 
-  document.getElementById('bs-total-assets').textContent=`$${totalAssets.toLocaleString()}`;
-  document.getElementById('bs-total-le').textContent=`$${totalLE.toLocaleString()}`;
+  document.getElementById('bs-total-assets').textContent=money(totalAssets);
+  document.getElementById('bs-total-le').textContent=money(totalLE);
   window._p6ComputedAssets=totalAssets; window._p6ComputedLE=totalLE;
   const balanced=Math.abs(totalAssets-totalLE)<1;
   const chk=document.getElementById('bs-balance-check');
   if(totalAssets>0||totalLE>0){
     chk.style.color=balanced?'var(--green)':'var(--red)';
-    chk.textContent=balanced?'Balance Sheet is in balance!':'Balance Sheet does not balance. Check your accounts and amounts.';
+    chk.textContent=stdText(balanced?'Balance Sheet is in balance!':'Balance Sheet does not balance. Check your accounts and amounts.');
   }
   const fb=document.getElementById('bs-calc-feedback');
   fb.className=`je-feedback ${balanced?'correct':'wrong'} show`;
-  fb.textContent=balanced?`Total Assets: $${totalAssets.toLocaleString()} = Total Liabilities + Equity: $${totalLE.toLocaleString()}. In balance!`:`Total Assets ($${totalAssets.toLocaleString()}) do not equal Total Liabilities + Equity ($${totalLE.toLocaleString()}). Review your accounts.`;
+  fb.textContent=balanced?`Total Assets: ${money(totalAssets)} = Total Liabilities + Equity: ${money(totalLE)}. In balance!`:`Total Assets (${money(totalAssets)}) do not equal Total Liabilities + Equity (${money(totalLE)}). Review your accounts.`;
 }
 
 function checkAllStatements(){
@@ -1851,20 +2131,22 @@ function checkAllStatements(){
 
   // Track which expected accounts were found correctly
   const isFound={};
+  const used=new Set();
+  total+=isAccounts.length;
   for(let i=0;i<isRowCount;i++){
     const acct=document.getElementById(`is-dd-${i}`)?.value;
     const amt=parseFloat(document.getElementById(`is-amt-${i}`)?.value)||0;
     const row=document.getElementById(`is-row-${i}`);
-    if(!acct&&amt===0){continue;} // empty extra row - skip
-    total++;
+    if(!acct&&amt===0){markRow(row,null);continue;}
+    if(!isExpected.hasOwnProperty(acct)||isFound[acct]) total++; // wrong or repeated extra row
     const expectedAmt=isExpected[acct];
-    const acctCorrect=[...REVS,...EXPS].includes(acct)&&isExpected.hasOwnProperty(acct);
+    const acctCorrect=[...REVS,...EXPS].includes(acct)&&isExpected.hasOwnProperty(acct)&&!isFound[acct];
     const amtCorrect=expectedAmt!==undefined&&Math.abs(amt-expectedAmt)<1;
     if(acctCorrect&&amtCorrect){
       correct++; isFound[acct]=true;
-      if(row){row.style.background='#e8f5e9';row.style.outline='2px solid var(--green)';}
+      markRow(row,true);
     } else {
-      if(row){row.style.background='#fce4ec';row.style.outline='2px solid var(--red)';}
+      markRow(row,false);
     }
   }
 
@@ -1874,11 +2156,11 @@ function checkAllStatements(){
   const reAmt=parseFloat(document.getElementById('re-amt-0')?.value)||0;
   const divBal=window._p6divBal;
   const reRow=document.getElementById('re-div-row');
-  if(reDDAct==='Dividends'&&Math.abs(reAmt-divBal)<1){
+  if((reDDAct==='Dividends'&&Math.abs(reAmt-divBal)<1)||(divBal===0&&!reDDAct&&reAmt===0)){
     correct++;
-    if(reRow){reRow.style.background='#e8f5e9';reRow.style.outline='2px solid var(--green)';}
+    markRow(reRow,true);
   } else {
-    if(reRow){reRow.style.background='#fce4ec';reRow.style.outline='2px solid var(--red)';}
+    markRow(reRow,false);
   }
 
   // Check BS asset rows
@@ -1893,22 +2175,23 @@ function checkAllStatements(){
     // Store sign separately for RE deficit check
     bsExpected[a+'_sign']=bal>=0?1:-1;
   });
+  // Balance sheet shows ENDING Retained Earnings; the ledger is still pre-closing here
+  bsExpected['Retained Earnings']=window._p6NetIncome-window._p6divBal;
 
   // Asset section
   for(let i=0;i<assetAccounts.length;i++){
     const acct=document.getElementById(`bsa-dd-${i}`)?.value;
     const amt=parseFloat(document.getElementById(`bsa-amt-${i}`)?.value)||0;
     const row=document.getElementById(`bsa-row-${i}`);
-    if(!acct&&amt===0){continue;}
     total++;
     const expectedAmt=bsExpected[acct];
-    const acctCorrect=ASSETS.includes(acct)&&bsExpected.hasOwnProperty(acct);
+    const acctCorrect=!used.has(acct)&&ASSETS.includes(acct)&&bsExpected.hasOwnProperty(acct);
     const amtCorrect=expectedAmt!==undefined&&Math.abs(amt-expectedAmt)<1;
     if(acctCorrect&&amtCorrect){
-      correct++;
-      if(row){row.style.background='#e8f5e9';row.style.outline='2px solid var(--green)';}
+      correct++; used.add(acct);
+      markRow(row,true);
     } else {
-      if(row){row.style.background='#fce4ec';row.style.outline='2px solid var(--red)';}
+      markRow(row,false);
     }
   }
 
@@ -1917,21 +2200,20 @@ function checkAllStatements(){
     const acct=document.getElementById(`bsle-dd-${i}`)?.value;
     const amt=parseFloat(document.getElementById(`bsle-amt-${i}`)?.value)||0;
     const row=document.getElementById(`bsle-row-${i}`);
-    if(!acct&&amt===0){continue;}
     total++;
     const expectedAmt=bsExpected[acct];
-    const acctCorrect=[...LIABS,'Common Stock','Retained Earnings'].includes(acct)&&bsExpected.hasOwnProperty(acct);
+    const acctCorrect=!used.has(acct)&&[...LIABS,'Common Stock','Retained Earnings'].includes(acct)&&bsExpected.hasOwnProperty(acct);
     const amtCorrect=expectedAmt!==undefined&&Math.abs(amt-expectedAmt)<1;
     if(acctCorrect&&amtCorrect){
-      correct++;
-      if(row){row.style.background='#e8f5e9';row.style.outline='2px solid var(--green)';}
+      correct++; used.add(acct);
+      markRow(row,true);
     } else {
-      if(row){row.style.background='#fce4ec';row.style.outline='2px solid var(--red)';}
+      markRow(row,false);
     }
   }
 
   const pct=total>0?correct/total:0;
-  const newFS=Math.round(pct*10);
+  const newFS=Math.round(pct*20);
   if(newFS>=(cycleScores.fs||0))cycleScores.fs=newFS;
   const fb=document.getElementById('fs-all-feedback');
   if(correct===total){
@@ -1939,7 +2221,7 @@ function checkAllStatements(){
     fb.textContent=`All ${total} rows correct across all three statements!`;
   } else {
     fb.className='je-feedback wrong show';
-    fb.textContent=`${correct} of ${total} rows correct. Rows highlighted in red need correction. Check account selection and dollar amount.`;
+    fb.textContent=`${correct} of ${total} rows correct. Rows marked "Check this" need correction. Check account selection and dollar amount.`;
   }
   const nw=document.getElementById('fs-next-wrap');
   if(nw) nw.hidden=false;
@@ -2057,7 +2339,7 @@ function p7(){
       <button class="viewer-btn" id="p7-atb-btn" aria-expanded="false" onclick="viewerToggle('p7-atb-panel','p7-atb-btn','📋 View Adjusted Trial Balance','📋 Hide Adjusted TB')">📋 View Adjusted Trial Balance</button>
       <div class="viewer-panel" id="p7-atb-panel"><h4>Adjusted Trial Balance (Phase 5)</h4>${atbHTML}</div>
       ${entriesHTML}
-      ${buildCheck(7,'After all closing entries, what is the post-closing balance in Retained Earnings? (Net Income minus Dividends. Whole dollar amount.)')}
+      ${buildCheck(7,stdText('After all closing entries, what is the post-closing balance in Retained Earnings? (Net Income minus Dividends. Whole dollar amount. If it is a deficit, enter a negative number.)'))}
     </div>
   </div>`;
   buildBar(7);
@@ -2070,9 +2352,65 @@ function p7(){
 }
 
 
+// PRACTICE FEEDBACK on typed work. Never touches cycleScores.
+function checkWork(){
+  const p=currentCyclePhase, el=id=>document.getElementById(id), val=id=>el(id)?.value||'', num=id=>parseFloat(val(id))||0;
+  const sid=a=>a.replace(/[\s\/]/g,'_'), near=(a,b)=>Math.abs(a-b)<1;
+  const ledger=p===5?window._atbLedger:buildLedger();
+  const side=a=>(getBal(a,ledger)>0)===DEBIT_NORMAL.has(a)?'Dr':'Cr';
+  let ok=0,total=0,blank=0;
+  // good: matches; empty: nothing typed; zeroOK: blank is the right answer
+  const tally=(row,good,empty,zeroOK)=>{
+    total++;
+    if(good||(empty&&zeroOK)){ok++;markRow(row,empty?null:true);}
+    else if(empty){blank++;markRow(row,null);}
+    else markRow(row,false);
+  };
+  if(p===2){
+    getSortedAccounts(ledger).forEach(a=>{
+      const b=Math.abs(getBal(a,ledger)), n=num('tb-'+sid(a)), d=val('dc-'+sid(a));
+      tally(el('tb-'+sid(a)).closest('.t-account'),near(n,b)&&(b===0||d===side(a)),!val('tb-'+sid(a))&&!d,b===0);
+    });
+  } else if(p===3||p===5){
+    const k=p===3?'utb':'atb'; let tot=0;
+    getSortedAccounts(ledger).forEach(a=>{
+      const b=Math.abs(getBal(a,ledger)), dr=b&&side(a)==='Dr'?b:0, cr=b&&side(a)==='Cr'?b:0, I=k+'-dr-'+sid(a), C=k+'-cr-'+sid(a); tot+=dr;
+      tally(el(I).closest('tr'),near(num(I),dr)&&near(num(C),cr),!val(I)&&!val(C),b===0);
+    });
+    const D=k+'-total-dr', C=k+'-total-cr';
+    tally(el(D).closest('tr'),near(num(D),tot)&&near(num(C),tot),!val(D)&&!val(C),false);
+  } else if(p===4){
+    savedAdjEntries.forEach((e,i)=>{
+      const k='adj'+(i+1), ids=['-dr','-cr','-dr-amt','-cr-amt'].map(x=>k+x);
+      tally(el(ids[0]).closest('.closing-block'),val(ids[0])===e.debit&&val(ids[1])===e.credit&&near(num(ids[2]),e.amount)&&near(num(ids[3]),e.amount),ids.every(x=>!val(x)),e.amount===0);
+    });
+  } else if(p===7){
+    const L=window._p7Ledger, ni=window._p7NetIncome, dv=window._p7Dividends, useIS=window._p7UseIS, RE='Retained Earnings', mid=useIS?'Income Summary':RE;
+    const revs=window._p7ActiveRevs.map(a=>[a,Math.abs(getBal(a,L)),0]), exps=window._p7ActiveExps.map(a=>[a,0,Math.abs(getBal(a,L))]);
+    const sum=(r,i)=>r.reduce((t,x)=>t+x[i],0);
+    const want=[revs.length?[...revs,[mid,0,sum(revs,1)]]:[], exps.length?[[mid,sum(exps,2),0],...exps]:[]];
+    if(useIS)want.push(ni>0?[[mid,ni,0],[RE,0,ni]]:ni<0?[[RE,-ni,0],[mid,0,-ni]]:[]);
+    want.push(dv?[[RE,dv,0],['Dividends',0,dv]]:[]);
+    want.forEach((exp,n)=>{
+      const left=[...exp]; let wrong=0;
+      for(let i=0;el(`cl${n+1}-acct-${i}`);i++){
+        const k=x=>`cl${n+1}-${x}-${i}`, row=el(k('acct')).closest('tr');
+        if(!val(k('acct'))&&!val(k('dr'))&&!val(k('cr'))){markRow(row,null);continue;}
+        const hit=left.findIndex(x=>x[0]===val(k('acct'))&&near(x[1],num(k('dr')))&&near(x[2],num(k('cr'))));
+        if(hit>=0){left.splice(hit,1);ok++;}else wrong++;
+        markRow(row,hit>=0);
+      }
+      total+=exp.length||wrong; blank+=Math.max(0,left.length-wrong);
+    });
+  }
+  const fb=el('work-feedback'), note=' This is practice feedback and does not change your score.';
+  if(ok===total){fb.className='je-feedback correct show';fb.textContent=`All ${total} correct!`+note;}
+  else{fb.className='je-feedback hint show';fb.textContent=`${ok} of ${total} correct${blank?`, ${blank} left blank`:''}. Look for items marked "Check this".`+note;}
+}
+
 // CHECK SYSTEM
 const MAX_ATT=5;
-function buildCheck(phase,q){return`<div class="check-section" id="check-${phase}"><div class="check-title">Phase ${phase} Check</div><div class="check-question">${q}</div><div class="check-input-row"><input type="number" class="check-input" id="v${phase}-input" placeholder="?" aria-label="Phase ${phase} answer" min="0"><button class="check-btn" id="v${phase}-btn" onclick="checkPhase(${phase})">Check</button></div><div class="check-feedback" id="v${phase}-feedback"></div><div class="attempt-bar" id="v${phase}-bar"></div><div class="check-attempts" id="v${phase}-attempts"></div><button class="next-phase-btn" id="v${phase}-next" onclick="${phase<7?'advanceTo('+(phase+1)+')':'goToReflection()'}">${phase<7?'Proceed to Phase '+(phase+1)+': '+PHASE_NAMES[phase]+' &rarr;':'Close the Books &rarr;'}</button></div>`;}
+function buildCheck(phase,q){return`${[2,3,4,5,7].includes(phase)?'<div class="work-check"><button class="fs-calc-btn" onclick="checkWork()">Check My Work (practice, not scored)</button><div class="je-feedback" id="work-feedback" aria-live="polite" aria-atomic="true"></div></div>':''}<div class="check-section" id="check-${phase}"><div class="check-title">Phase ${phase} Check</div><div class="check-question">${q}</div><div class="check-input-row"><input type="number" class="check-input" id="v${phase}-input" placeholder="?" aria-label="Phase ${phase} answer"><button class="check-btn" id="v${phase}-btn" onclick="checkPhase(${phase})">Check</button></div><div class="check-feedback" id="v${phase}-feedback" aria-live="polite" aria-atomic="true"></div><div class="attempt-bar" id="v${phase}-bar"></div><div class="check-attempts" id="v${phase}-attempts"></div><button class="next-phase-btn" id="v${phase}-next" onclick="${phase<7?'advanceTo('+(phase+1)+')':'goToReflection()'}">${phase<7?'Proceed to Phase '+(phase+1)+': '+PHASE_NAMES[phase]+' &rarr;':'Close the Books &rarr;'}</button></div>`;}
 function buildBar(phase){const bar=document.getElementById(`v${phase}-bar`);if(!bar)return;bar.innerHTML='';for(let i=0;i<MAX_ATT;i++){const d=document.createElement('div');d.className='attempt-dot remaining';d.id=`v${phase}-dot-${i}`;bar.appendChild(d);}}
 function updateBar(phase,used){for(let i=0;i<MAX_ATT;i++){const d=document.getElementById(`v${phase}-dot-${i}`);if(d)d.className='attempt-dot '+(i<used?'used':'remaining');}}
 function checkPhase(phase){
@@ -2085,15 +2423,16 @@ function checkPhase(phase){
   document.getElementById(`v${phase}-attempts`).textContent=`Attempt ${att} of ${MAX_ATT}`;
   const correct=vaultAnswers[phase];
   if(Math.abs(raw-correct)<1){
-    fb.className='check-feedback correct show';fb.innerHTML=`<strong>Correct!</strong> The answer is $${typeof correct==='number'?correct.toLocaleString():correct}.`;
+    fb.className='check-feedback correct show';fb.innerHTML=`<strong>Correct!</strong> The answer is ${phase===1?correct:money(correct)}.`;
     if(input)input.disabled=true;if(btn)btn.disabled=true;
     document.getElementById(`check-${phase}`)?.classList.add('unlocked');nextBtn?.classList.add('show');
-    const pts=att===1?10:att<=2?8:att<=3?6:att<=4?4:2;
+    const pts=att>MAX_ATT?0:att===1?10:att<=2?8:att<=3?6:att<=4?4:2;
     scorePhase(phase,pts);
+    phaseDone[phase]={value:input.value,cls:fb.className,html:fb.innerHTML,att};
   } else {
     if(att>=MAX_ATT){
-      fb.className='check-feedback revealed show';fb.innerHTML=`<strong>Answer:</strong> The correct answer is <strong>$${correct.toLocaleString()}</strong>. Review the notes above and proceed.`;
-      if(input)input.disabled=true;if(btn)btn.disabled=true;nextBtn?.classList.add('show');scorePhase(phase,0);
+      fb.className='check-feedback revealed show';fb.innerHTML=`<strong>Answer:</strong> The correct answer is <strong>${phase===1?correct:money(correct)}</strong>. Review the notes above and proceed.`;
+      if(input)input.disabled=true;if(btn)btn.disabled=true;nextBtn?.classList.add('show');scorePhase(phase,0);phaseDone[phase]={value:input.value,cls:fb.className,html:fb.innerHTML,att};
     } else {
       fb.className='check-feedback wrong show';fb.innerHTML=`<strong>Not quite.</strong> ${getHint(phase,att)} You have ${MAX_ATT-att} attempt(s) remaining.`;
     }
@@ -2110,26 +2449,38 @@ function getHint(phase,att){
   const pc=Object.entries(ownership).filter(([,o])=>o==='player').length;
   const h={
     1:['Count each numbered row.','Include the opening entry.','The total row does not count.','Each row = one complete journal entry.'],
-    2:['Add balances: all asset accounts + all expense accounts + Dividends.','Assets and expenses have debit (normal) balances.','Do not include liabilities, equity, or revenues.','Use the Phase 2 T-account viewer above.'],
+    2:['Add balances: all asset accounts + all expense accounts + Dividends.','Assets and expenses have debit (normal) balances.','Do not include liabilities, equity, or revenues.','Use the balances in the T-accounts above.'],
     3:['Enter each balance in Debit OR Credit based on its normal balance.','Assets and expenses: Debit. Liabilities, equity, revenues: Credit.','Your debit total should equal your credit total.','Use the Phase 2 viewer above for account balances.'],
-    4:[`Total all adjusting entries. Depreciation: $${adjDepreciation}${adjSuppliesUsed>0?` + Supplies used: $${adjSuppliesUsed}`:''}.`,`$50 x ${pc} properties = $${adjDepreciation} depreciation.${adjSuppliesUsed>0?` 70% of supplies = $${adjSuppliesUsed}.`:''}`,`Add both entries together for the total.`,'Make sure both entries have equal debits and credits.'],
+    4:['Read the depreciation note at the top of this phase.',`Depreciation is $50 for each property you own. You own ${pc}.`,`Multiply ${pc} x $50.`,'Do not include supplies in this answer.'],
     5:['Add all amounts in the Debit column of the adjusted trial balance above.','Accumulated Depreciation is in the Credit column (contra asset).','The highlighted rows show the adjustments applied.','Your debit and credit totals should be equal.'],
-    6:['Net Income = Total Revenues minus Total Expenses.','Add all revenue account balances, then subtract all expense account balances.','Use the Income Statement accounts you placed in the drag-and-drop above.','If expenses exceed revenues, Net Income will be negative (net loss).'],
+    6:['Net Income = Total Revenues minus Total Expenses.','Add all revenue account balances, then subtract all expense account balances.','Use the accounts and amounts you entered in the statement above.','If expenses exceed revenues, it is a net loss. Enter it with a minus sign.'],
     7:['Ending Retained Earnings = Net Income minus Dividends Declared.','If no dividends were declared, Ending RE equals Net Income.','This is the post-closing balance that goes on the balance sheet.','Check your Statement of Retained Earnings amounts from Phase 6.'],
   };
-  const arr=h[phase]||['Review your work carefully.'];return arr[Math.min(att-1,arr.length-1)];
+  const arr=h[phase]||['Review your work carefully.'];return stdText(arr[Math.min(att-1,arr.length-1)]);
 }
-function advanceTo(phase){currentCyclePhase=phase;renderPhase(phase);}
+// A phase the student already finished stays finished when they come back to it
+function showDonePhase(phase){
+  const d=phaseDone[phase]; if(!d)return;
+  const $=k=>document.getElementById(`v${phase}-${k}`); if(!$('input'))return;
+  $('input').value=d.value; $('input').disabled=true; $('btn').disabled=true;
+  $('feedback').className=d.cls; $('feedback').innerHTML=d.html; updateBar(phase,d.att);
+  $('attempts').textContent=`Attempt ${d.att} of ${MAX_ATT}`; $('next').classList.add('show');
+}
+function advanceTo(phase){
+  // grade the statements even if the student skipped the Check All Statements button
+  if(renderedPhase===6&&document.getElementById('fs-all-feedback'))checkAllStatements();
+  currentCyclePhase=phase;renderPhase(phase);}
 
 // REFLECTION GATE
 function goToReflection(){
   cycleScores.completion=10;cycleScores.je=Math.min(Math.round(cycleScores.je),20);
-  finalScore=Math.min(Object.values(cycleScores).reduce((s,v)=>s+v,0),90);
+  finalScore=Math.min(Object.values(cycleScores).reduce((s,v)=>s+v,0),100);
   document.getElementById('cycle-screen').classList.remove('active');
   document.getElementById('reflection-gate-screen').classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
+  const gh=document.querySelector('.gate-header h2');gh.setAttribute('tabindex','-1');gh.focus({preventScroll:true});
   const ta=document.getElementById('gate-reflection'),charEl=document.getElementById('gate-char-count');
-  ta.addEventListener('input',()=>{const len=ta.value.length;charEl.textContent=`${len} / 40 characters minimum`;charEl.style.color=len>=40?'var(--green)':'#888';});
+  ta.addEventListener('input',()=>{const len=ta.value.length;charEl.textContent=`${len} / 40 characters minimum`;charEl.style.color=len>=40?'var(--green)':'#595959';});
 }
 function submitReflection(){
   const ta=document.getElementById('gate-reflection'),err=document.getElementById('gate-error');
@@ -2139,59 +2490,71 @@ function submitReflection(){
 }
 
 // RESULTS
+function scoreRows(){return [
+    ['Journal Entries (gameplay)',cycleScores.je,20],['Post to Ledger',cycleScores.ledger,10],
+    ['Unadjusted Trial Balance',cycleScores.utb,10],['Adjusting Entries',cycleScores.adj,10],
+    ['Adjusted Trial Balance',cycleScores.atb,10],['Financial Statements',cycleScores.fs,20],
+    ['Closing Entries',cycleScores.closing,10],['Completion',cycleScores.completion,10],
+  ];}
 function showResults(){
+  resultsShown=true;
   document.getElementById('reflection-gate-screen').classList.remove('active');
   document.getElementById('complete-screen').classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
-  document.getElementById('final-score-display').textContent=`${finalScore}/90`;
-  document.getElementById('score-breakdown').innerHTML=[
-    ['Journal Entries (gameplay)',cycleScores.je,20],['Post to Ledger',cycleScores.ledger,10],
-    ['Unadjusted Trial Balance',cycleScores.utb,10],['Adjusting Entries',cycleScores.adj,10],
-    ['Adjusted Trial Balance',cycleScores.atb,10],['Financial Statements',cycleScores.fs,10],
-    ['Closing Entries',cycleScores.closing,10],['Completion',cycleScores.completion,10],
-  ].map(([l,e,mx])=>`<div class="score-row"><span class="score-row-label">${l}</span><span class="score-row-val">${e}/${mx}</span></div>`).join('');
+  document.getElementById('final-score-display').textContent=`${finalScore}/100`;
+  document.getElementById('score-breakdown').innerHTML=scoreRows().map(([l,e,mx])=>`<div class="score-row"><span class="score-row-label">${l}</span><span class="score-row-val">${e}/${mx}</span></div>`).join('');
   // Show appropriate completion message
   if(finalScore>=85)document.getElementById('badge-msg').style.display='block';
   else document.getElementById('no-badge-msg').style.display='block';
   if(scormOK){
-    SCORM.save(finalScore);
+    const sent=SCORM.save(finalScore);
     const sm=document.getElementById('scorm-msg');
     sm.style.display='block';
-    sm.textContent=`Score saved: ${finalScore}/90. Download your reflection card before leaving this page.`;
+    sm.textContent=sent?`Score saved: ${finalScore}/100. Download your reflection card before leaving this page.`:`Your score of ${finalScore}/100 could not be sent to your course. Download your reflection card and send it to your instructor.`;
+    if(!sent){sm.style.color='#7f0000';sm.style.background='#fce4ec';sm.style.borderColor='#b3152a';}
     const exitBtn=document.getElementById('exit-scorm-btn');
     if(exitBtn) exitBtn.style.display='inline-block';
     const exitNote=document.getElementById('exit-note');
     if(exitNote) exitNote.style.display='block';
   }
+  const ch=document.querySelector('.complete-banner h2');ch.setAttribute('tabindex','-1');ch.focus({preventScroll:true});
   buildReflectionCard();
 }
 
 // REFLECTION CARD PNG
 function buildReflectionCard(){
   const canvas=document.getElementById('reflection-canvas');
-  const W=700,H=420; canvas.width=W; canvas.height=H;
+  const W=700,H=620; canvas.width=W; canvas.height=H;
   const ctx=canvas.getContext('2d');
   ctx.fillStyle='#262D68'; ctx.fillRect(0,0,W,H);
   ctx.fillStyle='#FF9F1C'; ctx.fillRect(0,0,W,8); ctx.fillRect(0,H-8,W,8);
   ctx.fillStyle='#FF9F1C'; ctx.font='bold 26px Arial'; ctx.textAlign='center';
   ctx.fillText('Boardwalk Books LLC',W/2,50);
   ctx.fillStyle='rgba(255,255,255,0.7)'; ctx.font='12px Arial';
-  ctx.fillText('Crestwood Heights \u2022 Accounting Cycle Game',W/2,70);
+  ctx.fillText('Crestwood Heights \u2022 Accounting Cycle Game \u2022 Journal Entries Version',W/2,70);
   ctx.fillStyle='rgba(255,159,28,0.4)'; ctx.fillRect(40,82,W-80,1);
   ctx.fillStyle='white'; ctx.font='bold 17px Arial'; ctx.textAlign='left';
   ctx.fillText(`Student: ${playerName}`,48,108);
   ctx.fillStyle='#FF9F1C'; ctx.font='bold 20px Arial'; ctx.textAlign='right';
-  ctx.fillText(`Score: ${finalScore}/90`,W-48,108);
+  ctx.fillText(`Score: ${finalScore}/100`,W-48,108);
   ctx.fillStyle='rgba(255,255,255,0.6)'; ctx.font='11px Arial'; ctx.textAlign='left';
   ctx.fillText(`Date: ${new Date().toLocaleDateString()}`,48,126);
   const levelLabel=gameLevel===1?'Level 1: Getting Started':gameLevel===2?'Level 2: Building Equity':'Level 3: Full Portfolio';
   const stdLabel=accountingStandard==='ifrs'?'IFRS':'US GAAP';
   ctx.fillStyle='rgba(255,255,255,0.6)'; ctx.font='11px Arial'; ctx.textAlign='left';
-  ctx.fillText(`Level: ${levelLabel}  \u2022  Standard: ${stdLabel}`,48,142);
+  ctx.fillText(`${levelLabel}  \u2022  Standard: ${stdLabel}  \u2022  Closing: ${closingMethod==='is'?'Income Summary':'Direct to Retained Earnings'}`,48,142);
   ctx.fillStyle='rgba(255,159,28,0.3)'; ctx.fillRect(40,154,W-80,1);
-  ctx.fillStyle='#FF9F1C'; ctx.font='bold 12px Arial'; ctx.fillText('REFLECTION',48,176);
+  ctx.fillStyle='#FF9F1C'; ctx.font='bold 12px Arial'; ctx.fillText('SCORE BREAKDOWN',48,176);
+  let by=196;
+  scoreRows().forEach(([label,earned,max])=>{
+    ctx.fillStyle='rgba(255,255,255,0.85)'; ctx.font='13px Arial'; ctx.textAlign='left'; ctx.fillText(label,48,by);
+    ctx.fillStyle='white'; ctx.font='bold 13px Arial'; ctx.textAlign='right'; ctx.fillText(`${earned}/${max}`,W-48,by);
+    by+=19;
+  });
+  ctx.fillStyle='rgba(255,159,28,0.3)'; ctx.fillRect(40,by+6,W-80,1);
+  ctx.fillStyle='#FF9F1C'; ctx.font='bold 12px Arial'; ctx.textAlign='left'; ctx.fillText('REFLECTION',48,by+28);
   ctx.fillStyle='white'; ctx.font='13px Arial';
-  const maxW=W-96,lineH=20; let y=194,line='';
+  const maxW=W-96,lineH=20; let y=by+46,line='';
   reflectionText.split(' ').forEach(word=>{const test=line?line+' '+word:word;if(ctx.measureText(test).width>maxW&&line){if(y>H-40){ctx.fillText('...',48,y);return;}ctx.fillText(line,48,y);line=word;y+=lineH;}else line=test;});
   if(y<=H-40&&line) ctx.fillText(line,48,y);
   ctx.fillStyle='rgba(255,255,255,0.45)'; ctx.font='10px Arial'; ctx.textAlign='center';
@@ -2205,10 +2568,22 @@ function buildReflectionCard(){
 
 // KEYBOARD
 document.addEventListener('keydown',function(e){
+  if(e.key!=='Tab')return;
+  const open=[...document.querySelectorAll('.overlay.active,.cpu-modal-overlay:not(.hidden)')].filter(m=>m.getBoundingClientRect().width>0).pop();
+  const a=document.activeElement;
+  if(!open||a?.closest('#a11y-panel,#a11y-btn'))return;
+  const f=[...open.querySelectorAll('button,select,input')].filter(el=>!el.disabled&&el.offsetParent!==null);
+  if(!f.length)return;
+  const first=f[0],last=f[f.length-1];
+  if(!open.contains(a)||(!e.shiftKey&&a===last)){e.preventDefault();first.focus();}
+  else if(e.shiftKey&&a===first){e.preventDefault();last.focus();}
+});
+document.addEventListener('keydown',function(e){
   // Escape closes CPU modal
   if(e.key==='Escape'){
     const modal=document.getElementById('cpu-modal');
     if(modal&&!modal.classList.contains('hidden')){closeCPUModal();return;}
+    if(!document.getElementById('tb-ref-modal').classList.contains('hidden')){tbRefModalStay();return;}
   }
   if(e.key!=='Enter')return;
   const a=document.activeElement;
@@ -2225,15 +2600,40 @@ function exitSCORM(){
   if(note){note.textContent='Your score has been submitted. You may now close this window.';note.style.color='var(--green)';}
 }
 
-// Fallback: call LMSFinish if student closes or navigates away without clicking exit
-// Also warn the student if they try to leave mid-game before downloading their reflection card
+// Warn before leaving at any point until the results are showing
+let resultsShown=false;
 window.addEventListener('beforeunload',function(e){
-  SCORM.finish();
-  if(playerRoundCount>0&&!gameOver){
+  if(gameTransactions.length>0&&!resultsShown){
     e.preventDefault();
     e.returnValue='You have unsaved game progress. If you leave now, your progress will be lost.';
   }
 });
+// Close the LMS session only when the page is really going away. Doing this in beforeunload
+// ended the session even when the student chose to stay, so the final score was never saved.
+window.addEventListener('pagehide',function(e){if(!e.persisted)SCORM.finish();});
+</script>
+<script>
+(function(){
+  const btn=document.getElementById('a11y-btn'),panel=document.getElementById('a11y-panel');
+  const inputs=[...panel.querySelectorAll('input')],KEY='bb-display';
+  function apply(save){
+    inputs.forEach(i=>{if(i.value)document.documentElement.classList.toggle(i.value,i.checked);});
+    if(save){try{localStorage.setItem(KEY,JSON.stringify(inputs.filter(i=>i.checked&&i.value).map(i=>i.value)));}catch(e){}}
+  }
+  function open(o){panel.hidden=!o;btn.setAttribute('aria-expanded',o);}
+  try{const s=JSON.parse(localStorage.getItem(KEY)||'[]');inputs.forEach(i=>{if(s.includes(i.value))i.checked=true;});}catch(e){}
+  apply(false);
+  btn.addEventListener('click',()=>open(panel.hidden));
+  panel.addEventListener('change',()=>apply(true));
+  document.getElementById('a11y-reset').addEventListener('click',()=>{inputs.forEach(i=>i.checked=i.type==='radio'&&!i.value);apply(true);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){open(false);btn.focus();}});
+  // Skip link: go to whichever screen is showing
+  document.querySelector('.skip-link').addEventListener('click',e=>{
+    e.preventDefault();
+    const s=['setup-screen','game-screen','cycle-screen','reflection-gate-screen','complete-screen'].map(id=>document.getElementById(id)).find(el=>el.offsetParent!==null||(el.id==='setup-screen'&&!el.hidden));
+    if(s){s.setAttribute('tabindex','-1');s.focus();}
+  });
+})();
 </script>
 </body>
 </html>
